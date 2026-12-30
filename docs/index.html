@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haberim</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#111418">
+<style>
+  body{margin:0 auto;max-width:640px;padding:16px;background:#111418;color:#e8eaed;font:16px/1.5 system-ui,sans-serif}
+  h1{margin:0;font-size:24px} h2{font-size:18px;margin:24px 0 8px}
+  small{color:#9aa0a6}
+  nav{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
+  button{white-space:nowrap;border:1px solid #3c4043;background:none;color:inherit;border-radius:20px;padding:6px 14px;font:inherit}
+  button.secili{background:#8ab4f8;color:#111418;border-color:#8ab4f8}
+  details{border-bottom:1px solid #2a2e33;padding:10px 0}
+  summary{cursor:pointer}
+  .one summary{font-weight:600;font-size:17px}
+  p{margin:8px 0;color:#c7cbd1} a{color:#8ab4f8}
+</style>
+</head>
+<body>
+<h1>Haberim</h1>
+<small id="tarih">Yükleniyor…</small>
+<nav id="konular"></nav>
+<main id="liste"></main>
+<script>
+const el = (ad, metin) => { const e = document.createElement(ad); if (metin) e.textContent = metin; return e; };
+let veri, secili = "Hepsi";
+
+function kart(h, one) {
+  const d = el("details");
+  if (one) d.className = "one";
+  const a = el("a", "Kaynağa git →");
+  a.href = h.link; a.target = "_blank"; a.rel = "noopener";
+  d.append(el("summary", h.baslik), el("p", h.ozet), el("small", h.konu + " · "), a);
+  return d;
+}
+
+function ciz() {
+  const liste = document.getElementById("liste");
+  const nav = document.getElementById("konular");
+  const haberler = veri.haberler.filter(h => secili === "Hepsi" || h.konu === secili);
+  nav.replaceChildren(...["Hepsi", ...new Set(veri.haberler.map(h => h.konu))].map(k => {
+    const b = el("button", k);
+    if (k === secili) b.className = "secili";
+    b.onclick = () => { secili = k; ciz(); };
+    return b;
+  }));
+  liste.replaceChildren(el("h2", "Günün öne çıkanları"), ...haberler.slice(0, 10).map(h => kart(h, true)));
+  if (haberler.length > 10) liste.append(el("h2", "Diğerleri"), ...haberler.slice(10).map(h => kart(h, false)));
+}
+
+fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(v => {
+  veri = v;
+  document.getElementById("tarih").textContent =
+    new Date(v.guncelleme).toLocaleString("tr-TR") + (v.uyari ? " · " + v.uyari : "");
+  ciz();
+}).catch(() => { document.getElementById("tarih").textContent = "Haberler henüz hazır değil."; });
+</script>
+</body>
+</html>

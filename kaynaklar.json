@@ -1,0 +1,6 @@
+{
+  "Oyun geliştirme": ["https://godotengine.org/rss.xml", "https://www.gamedeveloper.com/rss.xml"],
+  "Yapay zekâ": ["https://huggingface.co/blog/feed.xml", "https://openai.com/news/rss.xml", "https://the-decoder.com/feed/"],
+  "Yazılım ve web": ["https://hnrss.org/frontpage", "https://github.blog/feed/"],
+  "Donanım": ["https://www.tomshardware.com/feeds/all", "https://www.phoronix.com/rss.php"]
+}
