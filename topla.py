@@ -6,6 +6,7 @@ from email.utils import parsedate_to_datetime
 
 SAAT = 36          # kaç saat geriye bakılsın
 KATEGORI_BASI = 12 # her konudan en fazla kaç haber
+KAYNAK_BASI = 4   # tek bir siteden en fazla kaç haber
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 
 
@@ -60,7 +61,8 @@ def topla():
         liste = []
         for adres in adresler:
             try:
-                liste += [h for h in oku(indir(adres)) if h["zaman"] >= sinir]
+                yeni = [h for h in oku(indir(adres)) if h["zaman"] >= sinir]
+                liste += sorted(yeni, key=lambda h: h["zaman"], reverse=True)[:KAYNAK_BASI]
             except Exception as e:
                 print(f"UYARI: {adres} okunamadı: {e}")
         liste.sort(key=lambda h: h["zaman"], reverse=True)
