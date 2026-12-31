@@ -1,0 +1,294 @@
+{
+ "guncelleme": "2026-12-31T01:59:34.087161+00:00",
+ "uyari": "",
+ "haberler": [
+  {
+   "baslik": "Paradox Interactive Oyun Geliştirmede Üretken Yapay Zekayı Zorunlu Kıldı",
+   "link": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+   "zaman": "2026-12-29T16:17:28+00:00",
+   "konu": "Oyun geliştirme",
+   "ozet": "Crusader Kings gibi oyunların geliştiricisi Paradox Interactive, çalışanlarına oyun geliştirme sürecinde yapay zeka kullanmak zorunda olduklarını bildirdi. Kabul etmeyenlerin ise sonuçlarıyla karşılaşacağı belirtildi.",
+   "puan": 9.0
+  },
+  {
+   "baslik": "2026 Yılı Oyun Endüstrisini Şekillendiren Beş Büyük Olay",
+   "link": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+   "zaman": "2026-12-29T20:51:23+00:00",
+   "konu": "Oyun geliştirme",
+   "ozet": "2026 yılı oyun endüstrisi için karmaşık bir yıl olarak geride kalıyor. Yapay zekanın yaygınlaşması, sürekli devam eden işten çıkarmalar ve video oyunları için harika bir çıkış sezonu bu yıla damgasını vurdu.",
+   "puan": 8.0
+  },
+  {
+   "baslik": "ByteDance Etkileşimli 4D Dünyalar İçin 'SeedWorld' Modelini Duyurdu",
+   "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "zaman": "2026-12-30T14:46:24+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "ByteDance; fizik, uzun süreli hafıza ve ses içeren 4D dünyalar oluşturan programlanabilir bir dünya modeli olan SeedWorld'ü piyasaya sürüyor. Kullanıcılar kameraları ve nesneleri fare, klavye veya sesli komutlarla kontrol edebiliyor.",
+   "puan": 7.0
+  },
+  {
+   "baslik": "Yapay Zeka Yardımıyla Matematiğin Büyük Birleşik Teorisinin Bir Kısmı Kanıtlanmış Olabilir",
+   "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "zaman": "2026-12-29T19:06:07+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "GitHub üzerinde Langlands programının yapay zeka destekli bir kanıtı paylaşıldı. Milyonlarca satır kod içeren bu çalışmanın arkasında Anthropic matematikçisinin olabileceği şüpheleri bulunuyor.",
+   "puan": 7.0
+  },
+  {
+   "baslik": "PlayStation 2 Üzerinde Windows NT Çalıştırmak",
+   "link": "https://rgsilva.com/blog/ps2-nt/",
+   "zaman": "2026-12-30T22:37:27+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Bir geliştirici tarafından PlayStation 2 konsolu üzerinde Windows NT işletim sisteminin çalıştırıldığı proje sergilendi.",
+   "puan": 7.0
+  },
+  {
+   "baslik": "Yapay Zeka İngiltere'deki İş Piyasasını Etkiliyor",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+   "zaman": "2026-12-30T18:59:33+00:00",
+   "konu": "Donanım",
+   "ozet": "İngiltere'nin büyük istihdam firmalarından Reed, mezun iş ilanlarında büyük bir düşüş yaşandığını ve programcılık rollerinin bundan en çok etkilenen alanlar arasında olduğunu bildirdi.",
+   "puan": 7.0
+  },
+  {
+   "baslik": "Anthropic, Claude Opus 5.6 Kullanan İşletmeler İçin Sıfır Veri Saklama Politikasını Sınırladı",
+   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "zaman": "2026-12-30T11:21:33+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "Anthropic, Sıfır Veri Saklama anlaşması olan şirketler için bile Claude Opus 5.6 prompt ve yanıtlarını varsayılan olarak 30 gün boyunca saklayacak. Şirket, bu verilerin hedeflenen saldırılara karşı korunmak için gerekli olduğunu belirtiyor.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "Alphabet Gemini Kod Hırsızlığını Önemli Olarak Nitelendirdi",
+   "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "zaman": "2026-12-30T10:08:23+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "Google, bir saldırganın kimlik bilgilerini kullanarak test ortamına sızdığını ve Gemini 4 kodlarını çaldığını açıkladı. Şirket kullanıcı verilerine erişildiğine dair bir bulguya rastlamadı.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "NIST – Kriptografik Algoritma Geçişleri",
+   "link": "https://csrc.nist.gov/projects/crypto-transitions",
+   "zaman": "2026-12-30T22:47:32+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "NIST, kriptografik algoritma geçişleri projeleriyle ilgili güncel rehber ve dökümanları paylaştı.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "Kuantum Sonrası Kriptografi Üzerine Ortak Açıklama",
+   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "zaman": "2026-12-30T22:10:02+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "ABD hükümeti ve ilgili kurumlar kuantum sonrası kriptografiye geçiş süreciyle ilgili ortak bir bildiri yayınladı.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "Riemann Hipotezi İçin İki Ayrı Kanıt Önerisi",
+   "link": "https://massr.net/maths/two-synthetic-rh/",
+   "zaman": "2026-12-30T19:38:51+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Matematik dünyasının önemli problemlerinden biri olan Riemann Hipotezi üzerine iki yeni sentetik kanıt önerisi paylaşıldı.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "GNU Hurd UEFI ve NVMe SSD Desteği Kazandı",
+   "link": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
+   "zaman": "2026-12-30T20:51:00-05:00",
+   "konu": "Donanım",
+   "ozet": "GNU Hurd projesi, UEFI üzerinden önyükleme yapmayı başardı ve NVMe SSD'lerden başlatma için erken destek kazandı. Donanım desteği genel olarak zayıf olsa da bu durum proje için önemli bir dönüm noktası oldu.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "Ölçeklenebilirlik Düzeltmeleriyle Box64 0.4.6 Çıktı",
+   "link": "https://www.phoronix.com/news/Box64-0.4.6-Released",
+   "zaman": "2026-12-30T19:05:06-05:00",
+   "konu": "Donanım",
+   "ozet": "ARM64 ve RISC-V sistemlerde x86_64 oyun ve ikililerini çalıştırmaya yarayan Box64 emülatörünün yeni sürümü yayınlandı.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "3D Baskılı Kuadrokopter ile 451 MPH Drone Hız Rekoru Kırıldı",
+   "link": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+   "zaman": "2026-12-30T17:09:48+00:00",
+   "konu": "Donanım",
+   "ozet": "Aerospace mühendisi Ben Biggs, Bambu Lab desteğiyle geliştirdiği 3D baskı drone ile saatte 727 kilometre hıza ulaşarak dünya rekoru kırdı.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "Elon Musk'ın Şirketi SpaceX Grok'u Claude'un Cevaplarıyla Eğitti İddiası",
+   "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "zaman": "2026-12-30T17:35:15+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "The New York Times'ın haberine göre SpaceX, Grok'u eğitmek için bir yıldan uzun süre gizlice Anthropic'in modellerini kullandı. Anthropic erişimi kestiğinde SpaceX mühendisleri kişisel hesaplara yöneldi.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Alibaba Qwen-Image-3.5 Modelinin Yüzlerce Düzenlemede Detayları Korumasını Sağlıyor",
+   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "zaman": "2026-12-30T13:26:54+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "Alibaba ATH, görsel oluşturma ve düzenleme için yeni Qwen-Image-3.5 modelini duyurdu. Şirket, modelin yüzlerce düzenleme boyunca detayları koruyabildiğini ve şeffaf arka planlı dosyalar üretebildiğini aktarıyor.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Anthropic Claude Kullanıcılarının Cihaz Verilerini Gizlice Topladığı İçin Özür Diledi",
+   "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "zaman": "2026-12-29T14:02:07+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "Anthropic, dolandırıcılığı önleme testi için Claude Masaüstü'ne eklenen gizli modül nedeniyle özür diledi ve toplanan verilerin silineceğini açıkladı. Şirket, kullanıcı güvenini yeniden kazanmak için incelemeleri sıkılaştırıyor.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "SteamOS Üzerine Anubis Nasıl Kurulur",
+   "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "zaman": "2026-12-30T23:00:52+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Steam Deck ve SteamOS kullanıcıları için Anubis uygulamasının kurulum rehberi paylaşıldı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Yapay Zeka Modelleri İnsanların Şiddetle Reddettiği Şeyleri Neden Tercih Ediyor",
+   "link": "https://arxiv.org/abs/2612.40127",
+   "zaman": "2026-12-30T22:34:47+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Açık uçlu alanlarda yapay zeka modellerinin revizyon süreçlerini ve insan tercihleriyle çelişen durumlarını inceleyen bir akademik makale yayınlandı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "RSS Neden En İyi Sosyal Medya Platformudur",
+   "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "zaman": "2026-12-30T20:12:23+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "RSS protokolünün yapısı ve neden geleneksel sosyal medya ağlarından daha iyi bir alternatif sunduğunu savunan bir yazı paylaşıldı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Terminal Grafik Kiti",
+   "link": "https://www.tgk.dev/",
+   "zaman": "2026-12-30T19:51:05+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Komut satırı ve terminallerde grafik arayüzler oluşturmayı sağlayan Terminal Graphics Kit aracı tanıtıldı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Linux Hayranları İçin 2026'nın Öne Çıkan Donanımları",
+   "link": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+   "zaman": "2026-12-30T20:46:46-05:00",
+   "konu": "Donanım",
+   "ozet": "2026 yılı boyunca Phoronix üzerinde test edilen Intel Grafikleri, NVIDIA Vera ve Ryzen işlemciler Linux kullanıcılarının en çok ilgisini çeken donanımlar oldu.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Açık Kaynaklı Nouveau Sürücüsü NVIDIA Sürücü Performansının Yüzde 60'ına Ulaştı",
+   "link": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+   "zaman": "2026-12-30T13:45:55-05:00",
+   "konu": "Donanım",
+   "ozet": "Açık kaynaklı Nouveau ve Mesa NVK grafik sürücülerinin RTX 50 Blackwell ve RTX 40 kartlarındaki performansları resmi NVIDIA sürücüleriyle kıyaslandı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Moore Threads S180 Grafik Kartının Işın İzleme Performansı Beklentilerin Gerisinde Kaldı",
+   "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+   "zaman": "2026-12-30T18:15:00+00:00",
+   "konu": "Donanım",
+   "ozet": "Çinli yeni amiral gemisi S180 GPU kağıt üzerinde iddialı olsa da, ışın izleme testlerinde giriş seviyesi RTX 5060 seviyesinde bir performans sergiledi.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Çinli Çip Kaçakçısı Yasaklı Nvidia Çiplerini Satarken Veri Merkezi İş Kurdu",
+   "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+   "zaman": "2026-12-30T17:45:00+00:00",
+   "konu": "Donanım",
+   "ozet": "Çip kaçakçılığı ile yasal iş kollarının kesişimi, ABD ihracat kontrollerinin karşılaştığı zorlukları gözler önüne serdi.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "GNU Hurd Projesine Yapay Zeka Katkıları Başladı",
+   "link": "https://www.phoronix.com/news/GNU-Hurd-Q3-2026",
+   "zaman": "2026-12-30T11:39:00-05:00",
+   "konu": "Donanım",
+   "ozet": "Açık kaynaklı GNU Hurd projesi, yapay zeka tarafından yapılan kod katkılarını almaya başladığını ve üç farklı init sistemi ile çalışabildiğini duyurdu.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Tıp Dergisi NEJM AI, Hakem Değerlendirmesinde Yapay Zekayı Standart Hale Getiriyor",
+   "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "zaman": "2026-12-30T18:17:47+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "NEJM AI, 2027'den itibaren hakem değerlendirmesinde iki yerine tek bir dış inceleme isteyecek ve yapay zeka destekli kontrolleri standart hale getirecek. Karar, gönderilerdeki artışa yetişmekte zorlanan derginin hakem bulma mücadelesi nedeniyle alındı.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Meta AI Yöneticisi Alexandr Wang'ın İnsanların Aptal Olacağı Yönündeki Sözleri Düşünce Deneyiydi",
+   "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+   "zaman": "2026-12-30T09:41:34+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "Meta AI başkanı Alexandr Wang'ın yapay zekanın insanları aptal bırakacağı yönündeki açıklamalarının en kötü senaryolara odaklanan kasıtlı bir düşünce deneyi olduğu belirtildi.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Yapay Zeka Sonrası Dönemin En Önemli Sorusu",
+   "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "zaman": "2026-12-30T23:16:43+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Black Myth: Wukong'un yaratıcısının kaleme aldığı makale yapay zeka sonrası dönemin kritik sorularını ele alıyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "BBB(3, 3) Rekoru Güncellendi",
+   "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "zaman": "2026-12-30T22:09:49+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Meşgul Kunduz (Busy Beaver) rekorları ve hesaplama teorisi üzerine yeni bir blog yazısı yayınlandı.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Kriptografinin Ana Karakter Sendromu Problemi",
+   "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "zaman": "2026-12-30T21:55:29+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Kriptografi topluluğunda alanın güncel yaklaşımları ve karşılaşılan ana karakter sendromu üzerine tartışmalar yapıldı.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "KDE Plasma Wayland Oturumuyla EndeavourOS Triton Yayınlandı",
+   "link": "https://www.phoronix.com/news/EndeavourOS-Triton",
+   "zaman": "2026-12-30T16:08:16-05:00",
+   "konu": "Donanım",
+   "ozet": "Arch Linux tabanlı dağıtım olan EndeavourOS, kullanıcılara çeşitli geliştirmeler sunan yeni Triton sürümünü çıkardı.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Samsung 32 İnç 4K QD-OLED Oyun Monitöründe İndirim Fırsatı",
+   "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot",
+   "zaman": "2026-12-30T16:39:16+00:00",
+   "konu": "Donanım",
+   "ozet": "Yüksek performanslı Odyssey OLED G8 oyuncu monitörü çeşitli platformlarda indirimli fiyatlarla oyunculara sunuluyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Linux 7.5 Eski ASUS Transformer Tabletler İçin Desteği Artırıyor",
+   "link": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
+   "zaman": "2026-12-30T11:19:11-05:00",
+   "konu": "Donanım",
+   "ozet": "2011-2012 dönemi ASUS Transformer tabletler için Linux çekirdeğine yeni sürücüler eklenerek eski cihazların desteklenmesi sağlanıyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Güney Kore'den Yapay Zeka Ajanları İçin Telefonu Kapatma İzni",
+   "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "zaman": "2026-12-30T16:38:56+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "Güney Kore, devlet memurlarının yapay zeka ajanlarının telefonlarını kapatabilmesine imkan tanıyan acil durum kılavuzu yayınladı. Benzer bir uygulamanın haftalık kullanıcı sayısı kısa sürede hızla arttı.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Bilgisayar, Lütfen",
+   "link": "https://computerplease.dev/",
+   "zaman": "2026-12-31T01:19:32+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "computer.dev adresinde yayınlanan proje yazılım ve web alanında tartışmalara açıldı.",
+   "puan": 2.0
+  }
+ ]
+}
