@@ -1,0 +1,31 @@
+name: Haberleri güncelle
+on:
+  schedule:
+    - cron: "43 3 * * *"   # Türkiye saatiyle 06:43
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: haber
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 topla.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json
+          git commit -m "haberler güncellendi" && git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: yayin
+        uses: actions/deploy-pages@v4
