@@ -1,277 +1,413 @@
 {
- "guncelleme": "2026-12-31T11:35:53.119917+00:00",
+ "guncelleme": "2026-12-31T11:58:19.301322+00:00",
  "uyari": "",
  "haberler": [
   {
-   "baslik": "İngiltere'de Yapay Zekâ Mezun İş Piyasasını Vurdu: Programcılık Rolleri Büyük Etki Altında",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
-   "zaman": "2026-12-30T18:59:33+00:00",
-   "konu": "Donanım",
-   "ozet": "İngiltere'nin en büyük istihdam firmalarından Reed, web sitesinde yayınlanan mezun iş ilanlarında %80'e varan bir düşüş yaşandığını bildirdi. Özellikle programcılık ve yazılım geliştirme rolleri bu krizden en çok etkilenen alanlar arasında bulunuyor.",
-   "puan": 9.0
-  },
-  {
-   "baslik": "ByteDance Etkileşimli 4D Dünyalar İçin SeedWorld Modelini Duyurdu",
-   "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-   "zaman": "2026-12-30T14:46:24+00:00",
-   "konu": "Yapay zekâ",
-   "ozet": "ByteDance, fizik kuralları, uzun süreli hafıza ve ses içeren 4D dünyalar üretebilen SeedWorld adlı programlanabilir dünya modelini tanıttı. Kullanıcılar bu dünyaları fare, klavye veya sesli komutlarla kontrol edebiliyor. SeedWorld 1.0 Önizlemesi şimdilik davetle seçilmiş kurumsal ortaklara sunuluyor.",
+   "baslik": "Google'ın Gemini Yapay Zekâ Kod Sızıntısı FBI Tarafından Araştırılıyor",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "zaman": "2026-12-30T09:28:47-05:00",
+   "konu": "Teknoloji",
+   "ozet": "Google'ın kısa süre önce piyasaya sürdüğü iki Gemini yapay zekâ modeline ait kodların çalınmasına yol açan siber saldırı FBI tarafından soruşturuluyor. Financial Times'ın haberine göre Google, olayı çözmek için federal ajansla birlikte çalışıyor. Gemini 4 modelinden nelerin çalındığı ise henüz tam olarak bilinmiyor.",
    "puan": 8.0
   },
   {
-   "baslik": "Super Mario Bros Kartuşunda Tüm Hamlet Oyunu Sahnelendi",
-   "link": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
-   "zaman": "2026-12-31T11:30:00+00:00",
-   "konu": "Donanım",
-   "ozet": "Bir yayıncı, değiştirilmemiş 40 KB'lık bir Super Mario Bros kartuşundaki oyun içi hata (glitch) ve kontrolcü bağlantı noktaları üzerinden saniyede 15.700 kontrol yaparak Shakespeare'in tüm Hamlet oyununu sesli olarak çalıştırmayı başardı.",
-   "puan": 8.0
-  },
-  {
-   "baslik": "Box64 0.4.6 Çıktı: ARM64 ve RISC-V İçin x86_64 Oyun Emülasyonu Gelişti",
-   "link": "https://www.phoronix.com/news/Box64-0.4.6-Released",
-   "zaman": "2026-12-30T19:05:06-05:00",
-   "konu": "Donanım",
-   "ozet": "ARM64, RISC-V ve LoongArch sistemlerinde x86_64 ikililerini ve oyunları çalıştırmaya yarayan Box64 emülatörünün 0.4.6 sürümü ölçeklenebilirlik ve sayfa boyutu iyileştirmeleriyle yayınlandı.",
-   "puan": 8.0
-  },
-  {
-   "baslik": "Anthropic Şirketi Güvenliği \"En Önemli Öncelik\" Olarak Belirledi",
+   "baslik": "Anthropic Hackerları Püskürttü: CEO Dario Amodei Güvenliği Öncelik Yapıyor",
    "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
    "zaman": "2026-12-31T11:07:55+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "Anthropic CEO'su Dario Amodei, yapay zekâ modellerinin çalınmasını önlemenin kritik olduğunu belirterek gelecek yıl güvenliği en önemli öncelik yapacaklarını duyurdu. Şirket, bu kapsamda en iyi geliştiricilerini güvenlik rollerine kaydırdı. Bu hamle, şirketin bu hafta korsanları başarılı bir şekilde engellemesinin ardından geldi.",
+   "ozet": "Anthropic, siber saldırganları sisteminden uzak tutmayı başardı. Şirket CEO'su Dario Amodei, en iyi geliştiricilerini güvenlik rollerine kaydırdıklarını ve gelecek yıl güvenliği bir numaralı öncelik yapacaklarını belirtti. Demokrasilerin modellerini hırsızlıktan koruyamaması durumunda yapay zekâ liderliğini sürdürmesinin bir anlamı olmayacağını vurguladı.",
+   "puan": 8.0
+  },
+  {
+   "baslik": "2026 Yılının En Büyük Siber Saldırıları ve Veri Sızıntıları",
+   "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "zaman": "2026-12-30T17:05:00+00:00",
+   "konu": "Teknoloji",
+   "ozet": "2026 yılı, büyük DOGE veri sızıntısı ve kritik altyapıların tehlikeye girmesi gibi olaylarla sarsıldı. Federal ajansların hacklenmesi de dahil olmak üzere dönemin en zararlı güvenlik ihlalleri raporda yer aldı. Bu olaylar yılın en büyük siber güvenlik krizleri olarak kayda geçti.",
    "puan": 7.0
   },
   {
-   "baslik": "Google, Gemini Kodlarının Çalındığını Doğruladı",
-   "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-   "zaman": "2026-12-30T10:08:23+00:00",
-   "konu": "Yapay zekâ",
-   "ozet": "Google, Noel tatilinde bir çalışanın kimlik bilgilerini kullanan saldırganın test ortamına sızarak Gemini 4 kodlarını çaldığını açıkladı. Şirket, kullanıcı verilerine erişildiğine dair bir bulguya rastlamadı. Benzer tehditlerle karşılaşan diğer yapay zekâ şirketleriyle birlikte endüstri çapında ortak çalışma çağrısı yapıldı.",
-   "puan": 7.0
-  },
-  {
-   "baslik": "NVIDIA VA-API Sürücüsü \"Ultra Direct Edition\" Çıktı",
-   "link": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
-   "zaman": "2026-12-31T06:30:19-05:00",
-   "konu": "Donanım",
-   "ozet": "CUDA arayüzlerini atlayarak doğrudan NVIDIA çekirdek modülleriyle iletişim kuran yeni VA-API sürücüsü \"Ultra Direct Edition\", sıfır kopyalama ile video kod çözme desteği sunuyor.",
-   "puan": 7.0
-  },
-  {
-   "baslik": "ABD Ajanslarından Kriptografik Algoritma Değişikliği Uyarısı",
-   "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
-   "zaman": "2026-12-31T09:55:57+00:00",
-   "konu": "Yapay zekâ",
-   "ozet": "NSA ve CISA dahil beş ABD ajansı, şirketlerin kuantum sonrası kriptografiye geçerken ilk önce değiştirmesi gereken algoritmaları açıkladı. Özellikle DSA, P-256 ve Ed25519 gibi savunmasız algoritmaların hızla terk edilmesi isteniyor. Bu uyarıların arkasında Anthropic ve OpenAI'ın matematiksel araştırmaları yer alıyor.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "SpaceX'in Grok Modellerini Eğitmek İçin Claude'un Cevaplarını Kullandığı İddia Edildi",
+   "baslik": "Elon Musk'ın SpaceX'inin Grok'u Eğitmek İçin Claude'un Yanıtlarını Kullandığı İddia Edildi",
    "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
    "zaman": "2026-12-30T17:35:15+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "The New York Times'ın haberine göre SpaceX, Grok modelini eğitmek için gizli bir şekilde bir yıldan uzun süre Anthropic'in modellerini kullandı. Anthropic erişimi engelledikten sonra SpaceX mühendisleri kişisel hesaplara yöneldi. Anthropic'in şikayetleri üzerine SpaceX projeyi sonlandırdı.",
-   "puan": 6.0
+   "ozet": "New York Times'ın haberine göre SpaceX, Grok modelini eğitmek için bir yıldan uzun süre Anthropic'in yapay zekâ modellerini gizlice kullandı. Anthropic erişimi kestiğinde mühendisler kişisel hesaplar ve üçüncü taraf sağlayıcılar üzerinden bu eğitime devam etti. Şirketin şikayeti üzerine yüzlerce kişinin dahil olduğu bu projeler sonunda durduruldu.",
+   "puan": 7.0
   },
   {
-   "baslik": "Alibaba'dan Yüzlerce Düzenlemede Detayları Koruyan Qwen-Image-3.5 Modeli",
-   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-   "zaman": "2026-12-30T13:26:54+00:00",
-   "konu": "Yapay zekâ",
-   "ozet": "Alibaba ATH, görsel üretimi ve düzenlemesi için geliştirdiği Qwen-Image-3.5 modelini piyasaya sürdü. Model, yüzlerce düzenleme boyunca görsel detaylarını koruyabiliyor, referans görselleri birleştirebiliyor ve şeffaf arka plana sahip dosyalar üretebiliyor.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "Görseller İçin Arama Aracı: Picgrep",
-   "link": "https://github.com/sunmodza/picgrep",
-   "zaman": "2026-12-31T07:55:34+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "GitHub üzerinde yayınlanan Picgrep aracı, OCR ve CLIP teknolojilerini kullanarak geliştiricilerin görseller içinde metin ve içerik araması yapmasını sağlıyor.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "Kriptografik Algoritma Geçiş Süreçleri",
-   "link": "https://csrc.nist.gov/projects/crypto-transitions",
-   "zaman": "2026-12-30T22:47:32+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "Finans ve teknoloji dünyasında, kuantum çağına hazırlık amacıyla kriptografik algoritmaların güncellenmesi ve değiştirilmesi süreci büyük ilgi görüyor.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "SpaceX'ten Ay İçin 605 Uyduluk Lunarlink Takımyıldızı Projesi",
+   "baslik": "SpaceX Ay İçin Yüksek Hızlı İnternet Sunacak 605 Uyduluk Lunarlink Takımyıldızını Açıkladı",
    "link": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
    "zaman": "2026-12-31T11:00:00+00:00",
    "konu": "Donanım",
-   "ozet": "SpaceX, Ay'daki görevleri ve gelecekteki yüzey faaliyetlerini desteklemek amacıyla Starlink'e optik bağlarla bağlanacak 605 uyduluk Lunarlink uydu takımyıldızı planını açıkladı.",
-   "puan": 6.0
+   "ozet": "SpaceX, Ay görevlerini ve gelecekteki Ay yüzeyi operasyonlarını desteklemek amacıyla 605 uyduluk bir takımyıldız projesi duyurdu. Lunarlink adı verilen bu sistem, optik bağlantılar aracılığıyla Starlink ağına bağlanacak.",
+   "puan": 7.0
   },
   {
-   "baslik": "Çinli Moore Threads S180 GPU'nun Işın İzleme Performansı Beklentilerin Gerisinde Kaldı",
-   "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
-   "zaman": "2026-12-30T18:15:00+00:00",
+   "baslik": "Yapay Zekâ İngiltere İş Piyasasını Vurdu: Mezun İşlerinde Yaklaşık %80 Düşüş",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+   "zaman": "2026-12-30T18:59:33+00:00",
    "konu": "Donanım",
-   "ozet": "Çin'in yeni amiral gemisi Moore Threads S180 grafik kartı kağıt üstünde iddialı olsa da, 3DMark Speed Way testindeki ilk ışın izleme performansı giriş seviyesi RTX 5060 seviyesinde kaldı.",
+   "ozet": "İngiltere'nin en büyük istihdam firması Reed, web sitesinde yayınlanan mezun iş ilanlarında dramatik bir düşüş yaşandığını açıkladı. Yapay zekânın etkisiyle programcılık rolleri bu krizden en çok etkilenen alanlar arasında yer alıyor.",
+   "puan": 7.0
+  },
+  {
+   "baslik": "Snapchat Çocuk Güvenliği Uzlaşması Kapsamında Gençler İçin 90 Dakikalık Sınır Getiriyor",
+   "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "zaman": "2026-12-30T10:23:46-05:00",
+   "konu": "Teknoloji",
+   "ozet": "Snapchat, ABD genelindeki eyaletlerle yaptığı çocuk güvenliği uzlaşması çerçevesinde genç kullanıcılara günlük 90 dakikalık süre sınırı getirmeyi kabul etti. Şirket ayrıca gece kısıtlamaları ve algoritmik akış üzerinde yeni kontroller uygulayacak. Anlaşma kapsamında 39 eyalet ve bölgeye 350 milyon dolar ödeme yapılacak.",
    "puan": 6.0
   },
   {
-   "baslik": "Çinli Çip Kaçakçısı 400 Milyon Dolarlık Yasaklı Nvidia Çipi Satarken Veri Merkezi Kurdu",
-   "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
-   "zaman": "2026-12-30T17:45:00+00:00",
-   "konu": "Donanım",
-   "ozet": "ABD ihracat kontrollerinin karmaşıklığını gözler önüne seren olayda, bir çip kaçakçısının yasadışı yollarla 400 milyon dolar değerinde yasaklı Nvidia çipi satarken aynı zamanda yasal bir veri merkezi işi kurduğu ortaya çıktı.",
+   "baslik": "Washington'dan Kriptografi Uyarısı: İlk Önce Değiştirilmesi Gereken Algoritmalar",
+   "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "zaman": "2026-12-31T09:55:57+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "ABD'li beş ajans, şirketlerin kuantum sonrası kriptografiye geçerken ilk olarak değiştirmesi gereken şifreleme algoritmalarını açıkladı. Özellikle DSA gibi savunmasız algoritmaların yanı sıra P-256 ve Ed25519'un da hızlıca terk edilmesi istendi. Anthropic ve OpenAI'ın matematiksel araştırmaları bu uyarının yapılmasına katkı sağladı.",
    "puan": 6.0
   },
   {
-   "baslik": "NEJM AI Dergisi Hakemlik Süreçlerinde Yapay Zekâ Kontrollerini Zorunlu Kılıyor",
-   "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-   "zaman": "2026-12-30T18:17:47+00:00",
+   "baslik": "Helen Toner'ın Açıklaması: Google Model Ağırlıkları Sorusuna Netlik Kazandırmalı",
+   "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "zaman": "2026-12-30T12:44:22+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "NEJM AI dergisi, yeterli hakem bulamaması nedeniyle 2027'den itibaren dış inceleme sayısını bire düşürecek ve yapay zekâ destekli editöryal kontrolleri standart hale getirecek. Yapay zekâ araçları sadece hataları işaretleyecek ancak karar verme yetkisi tamamen insan editörlerde kalacak.",
-   "puan": 5.0
+   "ozet": "Helen Toner, Google'ın muğlak duyurusuna tepki göstererek model ağırlıklarının çalınmadığının derhal netleştirilmesi gerektiğini belirtti. Ağırlıkların gerçekten alınmış olmasının, lider bir yapay zekâ şirketinin başına gelen ilk bilinen vaka olacağını ifade etti.",
+   "puan": 6.0
   },
   {
-   "baslik": "Anthropic'ten İşletmeler İçin Sıfır Veri Saklama Politikasında Sınırlama",
-   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-   "zaman": "2026-12-30T11:21:33+00:00",
+   "baslik": "vLLM-Omni İçin Bulut TPU Desteği Tanıtıldı",
+   "link": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+   "zaman": "2026-12-30T00:00:00+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "Anthropic, Sıfır Veri Saklama (ZDR) anlaşması olan şirketler için bile Claude Opus 5.6 istemlerini ve yanıtlarını varsayılan olarak 30 gün boyunca saklamaya başladı. Şirket, bu verilerin hedeflenen saldırılara ve devlet destekli casusluğa karşı korunmak için gerekli olduğunu belirtiyor.",
-   "puan": 5.0
+   "ozet": "Cloud TPU arka ucu; FLUX, Qwen-Image, Wan ve LTX-2 modellerini TPU v7x üzerinde sunuyor. Bu sistem Pallas dikkati, sıra paralelliği ve isteğe bağlı optimizasyonlarla birlikte görüntü ve video üretimi sağlıyor.",
+   "puan": 6.0
   },
   {
-   "baslik": "Meta Yapay Zekâ Yöneticisi Alexandr Wang'ın Açıklamaları Düşünce Deneyiydi",
-   "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-   "zaman": "2026-12-30T09:41:34+00:00",
-   "konu": "Yapay zekâ",
-   "ozet": "Meta AI yöneticisi Alexandr Wang'ın insanların yapay zekâya yenilecek kadar \"aptal\" olduğu yönündeki ifadelerinin en kötü senaryoları ele alan bir düşünce deneyi olduğu belirtildi. Wang, yapay zekânın işçileri ve girişimcileri değiştireceği senaryonun özel bir toplantıda tartışıldığını aktardı.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Kaliforniya'da Görselleri Etiketlemeyen Ücretsiz Yapay Zekâ Araçları Yasaklandı",
-   "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-   "zaman": "2026-12-31T08:00:01+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "Kaliforniya eyaleti, üretilen görsellere etiket ekleme zorunluluğuna uymayan ücretsiz yapay zekâ araçlarını yasa dışı ilan etti.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "WhatsApp'ın Meta Veri Toplama Politikası Uçtan Uca Şifrelemeyi Zayıflatıyor",
+   "baslik": "WhatsApp'ın Meta Veri Toplama Uygulaması Uçtan Uca Şifrelemeyi Zayıflatıyor",
    "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
    "zaman": "2026-12-31T06:05:35+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "Yeni bir analiz, WhatsApp'ın topladığı meta verilerin mesajlaşmalardaki uçtan uca şifrelemenin gizlilik korumasını bir ölçüde zayıflattığını öne sürüyor.",
-   "puan": 5.0
+   "ozet": "Yapılan bir analize göre WhatsApp'ın meta veri toplama politikaları, sunulan uçtan uca şifrelemenin güvenliğini zayıflatıyor. Bu durum gizlilik savunucuları arasında eleştirilere neden oluyor.",
+   "puan": 6.0
   },
   {
-   "baslik": "Linux 7.5 Sürümüne ASUS NVMe Kutuları İçin RGB Sürücüsü Eklendi",
-   "link": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
-   "zaman": "2026-12-31T06:15:50-05:00",
+   "baslik": "Claude AI, 1980'lerin Sonu Sun Microsystems İş İstasyonlarını Linux ile Hayata Döndürdü",
+   "link": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+   "zaman": "2026-12-31T06:51:23-05:00",
    "konu": "Donanım",
-   "ozet": "Linux 7.5 çekirdeğine eklenen yeni \"asus-aura-scsi\" sürücüsü sayesinde, ASUS ROG NVMe harici disk kutularının RGB LED aydınlatmaları doğrudan kontrol edilebilecek.",
-   "puan": 5.0
+   "ozet": "Linux çekirdeği eski donanım desteklerini düşürürken, yapay zekâ yardımıyla 1980'lerin sonuna ait Motorola 68000 tabanlı Sun-3 UNIX iş istasyonları tekrar çalışır hale getirildi. Yapay zekâ modellerinin desteğiyle nostaljik donanımlar Linux üzerinde yeniden canlandırılıyor.",
+   "puan": 6.0
   },
   {
-   "baslik": "GNU Hurd UEFI ve NVMe SSD Desteğiyle Başlatıldı",
-   "link": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
-   "zaman": "2026-12-30T21:36:00-05:00",
+   "baslik": "Yayıncı, Modifiye Edilmemiş 40KB Super Mario Bros. Kartuşuna Tüm Hamlet'i Sığdırdı",
+   "link": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
+   "zaman": "2026-12-31T11:30:00+00:00",
    "konu": "Donanım",
-   "ozet": "GNU Hurd işletim sistemi, yıl sonu raporuna göre UEFI üzerinden başlatılmayı ve bir NVMe SSD'den başarılı bir şekilde önyükleme yapmayı başardı; ancak genel donanım desteği hâlâ zayıf.",
+   "ozet": "Bir yayıncı, Super Mario Bros. oyunundaki bir hatadan (ACE glitch) yararlanarak Shakespeare'in Hamlet oyununun 29.440 kelimesini sesler dahil olmak üzere kontrol cihazı girdileriyle oynatmayı başardı. Saniyede 15.700 kontrol döngüsüyle ses ve görseller aktarıldı.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "Fed Yetkilileri Daha Fazla Faiz Artışı Bekliyor, Bazıları Büyük Adımlara Açık",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "zaman": "2026-12-30T19:43:41+00:00",
+   "konu": "Finans",
+   "ozet": "Federal Rezerv (Fed), 8-9 Aralık tarihlerinde gerçekleştirilen toplantının tutanaklarını çarşamba günü yayınladı. Tutanaklara göre yetkililer önümüzdeki süreçte daha fazla faiz artışının gelebileceğini öngörüyor ve bazı üyeler büyük hamlelere yeşil ışık yakıyor.",
+   "puan": 6.0
+  },
+  {
+   "baslik": "Trump Savaş ve Ölüm İçeren Tahmin Piyasası Kumarını Yasakladı",
+   "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "zaman": "2026-12-30T13:25:25-05:00",
+   "konu": "Teknoloji",
+   "ozet": "Beyaz Saray, başkanın savaş ve ölüm içeren tahmin piyasası bahislerini genişleten yeni yasaları imzaladığını duyurdu. CFTC kayıtlı Kalshi ve Polymarket gibi platformların sunabileceği sözleşmelere yeni kısıtlamalar getirildi. Kamu yararına aykırı faaliyetlerin engellenmesi amacıyla bu adımın atıldığı belirtiliyor.",
    "puan": 5.0
   },
   {
-   "baslik": "EndeavourOS Triton Sürümü KDE Plasma Wayland Desteğiyle Yayınlandı",
-   "link": "https://www.phoronix.com/news/EndeavourOS-Triton",
-   "zaman": "2026-12-30T16:08:16-05:00",
-   "konu": "Donanım",
-   "ozet": "Arch Linux tabanlı dağıtım EndeavourOS, yıl kapatılırken KDE Plasma Wayland canlı oturumu ve COSMIC masaüstü seçeneği içeren \"Triton\" sürümünü duyurdu.",
+   "baslik": "Jeotermal Enerji 2027'de Şebekeleri Yeniden Şekillendirmeye Hazırlanıyor",
+   "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+   "zaman": "2026-12-30T16:45:00+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Jeotermal enerji son bir yılda büyük adımlar attı ve 2027 yılı için güçlü bir konuma geldi. Bu gelişmeler enerji şebekelerinin geleceği üzerinde etkili olacak.",
    "puan": 5.0
   },
   {
-   "baslik": "Açık Kaynaklı Nouveau ve NVK Sürücülerinin Performansı Ölçüldü",
-   "link": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
-   "zaman": "2026-12-30T13:45:55-05:00",
-   "konu": "Donanım",
-   "ozet": "RTX 50 ve RTX 40 serisi kartlar üzerinde yapılan yıl sonu testlerinde, açık kaynaklı Nouveau ve Mesa NVK grafik sürücülerinin resmi NVIDIA Linux sürücülerinin yaklaşık %60'ı kadar performans sunduğu görüldü.",
+   "baslik": "Egzersizin Beyni Koruma Gücünün Sırrı Kanda Saklı Olabilir",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+   "zaman": "2026-12-30T11:10:10-05:00",
+   "konu": "Bilim",
+   "ozet": "Bilim insanları, egzersizin hafızayı korumaya yardımcı olan kas üretimi bir proteinle dolaşımdaki küçük parçacıkları zenginleştirdiğini keşfetti. Yaşlı farelerde yapılan deneyler, bu parçacıkların hafızayı geliştirdiğini ve Alzheimer benzeri hafıza kayıplarını önlediğini gösterdi.",
    "puan": 5.0
   },
   {
-   "baslik": "Güney Kore'den Yapay Zekâ Ajanları İçin \"Telefonu Kapatın\" Talimatı",
-   "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-   "zaman": "2026-12-30T16:38:56+00:00",
+   "baslik": "Mars'ta Yaşam Yüzeyin Milimetrelerce Altında Gizli Olabilir",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "zaman": "2026-12-30T10:49:22-05:00",
+   "konu": "Bilim",
+   "ozet": "Mars'ta yaşamın yüzeyin hemen altında gizlenebileceği ve havadan su çekerek neredeyse tüm Mars yılı boyunca uyku modunda kalabileceği belirtildi. Bilim insanları, canlı Mars mikroplarını ararken rehberlik edebilecek beş olağanüstü hayatta kalma stratejisi belirledi.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Minik Manyetik Hortumlar Kuantum Cihazlarındaki Gizli Kusurları Ortaya Çıkarıyor",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+   "zaman": "2026-12-30T10:20:12-05:00",
+   "konu": "Bilim",
+   "ozet": "Fizikçiler, minik manyetik hortumların kuantum cihazlarının içindeki gizli kusurları parçalarına ayırmadan açığa çıkarabileceğini keşfetti. Bu beklenmedik bulgu, geleneksel denetim yöntemlerine kıyasla daha iyi bilgisayar belleği ve sensörler geliştirilmesini sağlayabilir.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Tıp Dergisi NEJM AI, Hakem Değerlendirmelerine Yapay Zekâ Kontrollerini Ekliyor",
+   "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "zaman": "2026-12-30T18:17:47+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "Güney Kore, kamu çalışanlarına yapay zekâ ajanlarından gelen çağrılarda telefonu kapatma yetkisi veren acil durum kılavuzu yayınladı. Ülkede bu tür uygulamaları kullananların sayısı kısa sürede büyük bir artış gösterdi.",
-   "puan": 4.0
+   "ozet": "2027'den itibaren NEJM AI dergisi, artan makale başvurularına yetişmek amacıyla hakem sürecinde yapay zekâ destekli editoryal kontrolleri standart hale getirecek. Yeni politika kapsamında yapay zekâ araçları hataları işaretleyebilecek ancak karar verme yetkisi tamamen insan editörlerde kalacak.",
+   "puan": 5.0
   },
   {
-   "baslik": "Sri Lanka'daki Bir Akademi İngiltere'ye Yönelik Yapay Zekâ İçerikleri Eğitimi Veriyor",
+   "baslik": "Sesle Kontrol Edilen 3D Modelleme ve Baskı Deneyimi",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "zaman": "2026-12-30T01:28:11+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "OpenAI teknolojileri kullanılarak Mac üzerindeki Bambu Studio'nun sesle kontrol edilmesi Tony Stark'ın Jarvis deneyimine benzetildi. Basit bir 3D nesnenin yüksek sesle tarif edilerek modellenmesi ve doğrudan yazıcıya gönderilmesi başarıldı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Sri Lanka'daki 'Akademi' İngiltere'ye Yapay Zekâ Üretimi Nefret İçerikleri Yaymak İçin Yüzlerce Kişi Eğitiyor",
    "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "zaman": "2026-12-31T09:16:33+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "Sri Lanka merkezli bir akademinin, İngiltere'yi yapay zekâ üretimi ırkçı ve nefret içerikli materyallerle doldurmak üzere yüzlerce kişiye eğitim vermeye devam ettiği bildirildi.",
-   "puan": 4.0
+   "ozet": "Sri Lanka merkezli bir kuruluşun, İngiltere'ye yönelik yapay zekâ tabanlı ırkçı ve nefret içerikli materyaller üretmek üzere yüzlerce kişiyi eğittiği ortaya çıktı. Gelen tepkilere rağmen bu eğitimlerin devam ettiği bildirildi.",
+   "puan": 5.0
   },
   {
-   "baslik": "Chromium, F-Droid Mağazasında Yerini Aldı",
-   "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-   "zaman": "2026-12-31T07:49:12+00:00",
+   "baslik": "Çarşamba Günü İçin Üç Kararlı Çekirdek Sürümü Yayınlandı",
+   "link": "https://lwn.net/Articles/1117028/",
+   "zaman": "2026-12-30T13:59:55+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "Google Chrome'un temelini oluşturan açık kaynaklı web tarayıcısı Chromium, Android için açık kaynaklı uygulama mağazası F-Droid üzerinden indirilebilir hale geldi.",
-   "puan": 4.0
+   "ozet": "Greg Kroah-Hartman, 6.12.124, 6.6.167 ve 6.1.197 kararlı Linux çekirdek sürümlerinin yayınlandığını duyurdu. Tatil döneminde olmasına rağmen gelen yoğun CVE düzeltmesi talepleri üzerine bu eski LTS sürümleri güncellendi.",
+   "puan": 5.0
   },
   {
-   "baslik": "2026 Yılında Linux Hayranlarının En Çok İlgi Gösterdiği Donanımlar",
-   "link": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
-   "zaman": "2026-12-30T20:46:46-05:00",
+   "baslik": "Çarşamba Günü İçin Kritik Güvenlik Güncellemeleri Yayınlandı",
+   "link": "https://lwn.net/Articles/1117027/",
+   "zaman": "2026-12-30T13:50:41+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Debian, Fedora, Gentoo, Mageia, Slackware, SUSE ve Ubuntu gibi birçok Linux dağıtımı çeşitli paketler için güvenlik güncellemeleri yayınladı. Sistem yöneticilerinin olası açıklar için paketlerini güncellemeleri öneriliyor.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "ReactOS Katmanlı Pencereler Desteğini Geliştirdi ve Aero Glass Efektini Çalıştırdı",
+   "link": "https://www.phoronix.com/news/ReactOS-Layered-Windows",
+   "zaman": "2026-12-31T06:38:01-05:00",
    "konu": "Donanım",
-   "ozet": "Phoronix verilerine göre, 2026 yılında Linux kullanıcılarının en çok ilgi gösterdiği donanımlar arasında Intel Grafikleri, NVIDIA Vera ve Ryzen 9 9950X3D2 işlemciler yer aldı.",
+   "ozet": "Yılbaşı arifesinde ReactOS projesi için yeni bir güncelleme duyuruldu. Katmanlı pencereler için geliştirilen destek sayesinde grafik sorunları giderildi ve Windows Aero Glass efekti sistemde çalışır hale getirildi.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "NVIDIA VA-API Sürücüsü 'Ultra Direct Edition' CUDA Olmadan Doğrudan Kod Çözme Getiriyor",
+   "link": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
+   "zaman": "2026-12-31T06:30:19-05:00",
+   "konu": "Donanım",
+   "ozet": "Üçüncü taraf açık kaynaklı NVIDIA VA-API sürücüsü büyük bir güncelleme aldı. Yeni 'Ultra Direct Edition' sürümü, NVIDIA'nın NVDEC CUDA arayüzleri yerine doğrudan çekirdek modülleriyle iletişim kurarak sıfır kopyalı video kod çözme sağlıyor.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Erken Moore Threads S180 RT Performansı Beklentilerin Gerisinde Kaldı",
+   "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+   "zaman": "2026-12-30T18:15:00+00:00",
+   "konu": "Donanım",
+   "ozet": "Çin'in yeni amiral gemisi grafik kartı Moore Threads S180, kağıt üzerinde RTX 5080 ile kapışsa da ilk 3DMark Speed Way test sonuçlarına göre ışın izleme performansı giriş seviyesi RTX 5060 seviyesinde kaldı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "Küçük Bir Asya Ülkesi Turistleri Uçan Taksilerle Taşıyan İlk Ülke Olmaya Hazırlanıyor",
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "zaman": "2026-12-30T23:13:14+00:00",
+   "konu": "Finans",
+   "ozet": "Çinli hava taksi şirketi Ehang, Çin dışındaki ilk hava işletmecisi sertifikasını Sri Lanka'dan çarşamba günü aldı. Bu gelişmeyle birlikte ülkede turistlerin uçan taksilerle taşınmasının önü açıldı.",
+   "puan": 5.0
+  },
+  {
+   "baslik": "EPA Çevrim İçi Arşivini Kapatmaktan Vazgeçti",
+   "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+   "zaman": "2026-12-30T17:59:07-05:00",
+   "konu": "Teknoloji",
+   "ozet": "Çevre Koruma Ajansı (EPA), arama yapılabilir web arşivini kapatma kararından şimdilik vazgeçti. Bilim insanları ve savunucuların güvendiği binlerce tarihi kaydı barındıran bu arşiv açık kalmaya devam edecek. Birçok sağlık ve çevre grubu da kapatma planına karşı çıkmıştı.",
    "puan": 4.0
   },
   {
-   "baslik": "Claude Sift Beacon Kanıtı",
+   "baslik": "Kalshi Sıradan Oyuncunun Aleyhine mi Çalışıyor?",
+   "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+   "zaman": "2026-12-30T18:49:46+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Kalshi herkesin adil bir şansa sahip olduğunu savunuyor. Ancak Wall Street Journal tarafından yapılan bir araştırma, bazı oyuncuların büyük bir avantaja sahip olabileceğini öne sürüyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "2026'da Tahmin Piyasaları: Kumar Oynatmadığımızı Söylüyoruz, Hakimler İse Kumar Olduğunu Belirtiyor",
+   "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+   "zaman": "2026-12-30T12:00:04+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Mahkemeler, spor etkinlikleri sözleşmelerinin kumar olmadığını savunan tahmin piyasası iddialarını arka arkaya reddediyor. Yargıçlar bu tür platformların faaliyetlerinin kumara girdiğini onaylıyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "NASA'nın Artemis III Kısa Yığın Yakıt Testi Geri Sayımı Açıklandı",
+   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "zaman": "2026-12-30T19:21:39+00:00",
+   "konu": "Bilim",
+   "ozet": "Artemis III görevi öncesinde NASA ve ESA astronotlarının katılacağı testler planlanıyor. Florida'daki Kennedy Uzay Merkezi'ndeki fırlatma ekibi, alçak Dünya yörüngesindeki kenetlenme hedefleri için hazırlıklar yapıyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Olağandışı Yüksek Enerjili Nükleer Geri Tepme Yeni Bir Temel Kuvvet Önerisini Doğurdu",
+   "link": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+   "zaman": "2026-12-30T12:00:01-05:00",
+   "konu": "Bilim",
+   "ozet": "Karanlık madde evrendeki fazla yerçekimini açıklamak için öne sürülse de, bugüne kadar hiçbir deneyde doğrudan parçacıkları bulunamadı. Yapılan son gözlemler ve yüksek enerjili nükleer geri tepmeler yeni teorilerin doğmasına yol açıyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Amos Wenger'in Kod Yazma Deneyimi Üzerine Düşünceleri",
+   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "zaman": "2026-12-30T01:19:23+00:00",
+   "konu": "Yapay zekâ",
+   "ozet": "Yazılım geliştiricisi Amos Wenger, elle kod yazmaktan keyif aldığını ancak artık yapay zekâ ile birlikte bir mucit gibi hissettiğini belirtti. Geleneksel bir kod yazarı olmaktan ziyade yeni bir yaratıcılık düzeyine ulaştığını ifade etti.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "2026'nın En Popüler GitHub Blog Yazıları: Kodlama Ajanları ve Otomasyon",
+   "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "zaman": "2026-12-30T16:00:00+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "GitHub Blog okurlarının 2026 yılında en çok ilgi gösterdiği yazılar derlendi. Kodlama ajanları, iş otomasyonu ve Git altyapısı bu yılın en çok okunan konuları arasında yer aldı.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Paperless-ngx ile Belge Yönetim Sistemi İncelemesi",
+   "link": "https://lwn.net/Articles/1107829/",
+   "zaman": "2026-12-30T14:55:28+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Kağıtsız ofis hayaline doğru atılan adımlardan biri olan Paperless-ngx belgelendirme sistemi incelendi. OCR (optik karakter tanıma), etiketleme ve tam metin arama gibi özelliklerle taranmış belgelerin yönetilmesini kolaylaştırıyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Tahmin Piyasası Yatırımcıları 2027 Faiz Görünümünde İkiye Bölündü",
+   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "zaman": "2026-12-30T19:47:49+00:00",
+   "konu": "Finans",
+   "ozet": "Yatırımcılar, merkez bankasının gelecek yıl faiz oranlarını tam olarak 25, 50 veya 75 baz puan artıracağı konusunda benzer olasılıklar öngörüyor. Piyasada faiz artışının boyutu konusunda net bir fikir birliği bulunmuyor.",
+   "puan": 4.0
+  },
+  {
+   "baslik": "Oura Ring 5 ve RingConn Gen 3 Karşılaştırması",
+   "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+   "zaman": "2026-12-30T15:43:18+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Tatil sonrası kendini ödüllendirmek isteyenler için yeni akıllı yüzük modelleri incelendi. Oura Ring 5 ve RingConn Gen 3 arasında kullanıcıların tercihlerini etkileyebilecek bazı farklılıklar bulunuyor.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Müşteriler 2026'da Akıllı Cihaz Şirketlerinin Büyüme Sancılarını Yaşadı",
+   "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+   "zaman": "2026-12-30T13:00:27+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Kaleme alınan bir köşe yazısında, akıllı cihaz şirketlerinin yaşadığı zorlukların faturasını müşterilerin ödediği belirtiliyor. En son yazılımlar olmasa bile bir buzdolabının gıdaları soğuk tutması gerektiği vurgulanıyor.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Çalışma Şili'deki Orman Yangınlarını Şiddetlendiren İstilacı Bitkileri Belirledi",
+   "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+   "zaman": "2026-12-30T20:20:01-05:00",
+   "konu": "Bilim",
+   "ozet": "İklim değişikliği ve uzun süreli kuraklıklar Şili'deki orman yangını riskini artırıyor. Araştırmalar, yerli olmayan istilacı bitkilerin de ekosistemlerin yanabilirliğini artırarak yangın davranışını değiştirdiğini ortaya koyuyor.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "2026 NASA Mühendislik ve Güvenlik Merkezi Onur Ödülleri",
+   "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "zaman": "2026-12-30T20:20:27+00:00",
+   "konu": "Bilim",
+   "ozet": "NASA mühendislik ekibinden Janelle L. Coutts, Susana P. Douglas ve Dr. Jessica A. Gaskin üstün liderlik ve teknik katkılarından ötürü ödüllendirildi. Ödüller kimyasal, malzemeler ve termal değerlendirmeler ile ticari parça analizlerindeki yenilikçi çalışmalara verildi.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Mikroskobik Diş İzleri Soyu Tükenmiş Güney Afrika Keçisinin Karışık Diyetini Ortaya Çıkardı",
+   "link": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+   "zaman": "2026-12-30T15:00:02-05:00",
+   "konu": "Bilim",
+   "ozet": "Güney Afrika dağlarında yaşamış soyu tükenmiş bir keçi akrabasının dişleri incelendi. Dişlerindeki mikroskobik çukur ve çizikler, bu hayvanın sadece otla değil, çoğunlukla yaprak ve çalılarla beslendiğini gösterdi.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Basit Bir Model Bazı Bitki Köklerinin Neden Dalgalı Büyüdüğünü Açıklayabilir",
+   "link": "https://phys.org/news/2026-12-simple-roots.html",
+   "zaman": "2026-12-30T13:20:01-05:00",
+   "konu": "Bilim",
+   "ozet": "Bitki kökleri her zaman doğrudan aşağıya doğru büyümez; bazıları sık sık yön değiştirerek dalgalı yollar izler. Bu dalgalı köklerin bazı bitkilerde neden ortaya çıktığı konusu yeni bir modelle açıklanmaya çalışılıyor.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Yeni Yıl Kararları Gerçekten İşe Yarıyor mu? Bilim İnsanlarından Şaşırtıcı Cevap",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "zaman": "2026-12-30T09:13:57-05:00",
+   "konu": "Bilim",
+   "ozet": "Bir yıl süren bir araştırmaya katılanların yaklaşık yüzde altmışı yeni yıl kararlarına bağlı kaldıklarını belirtti. Bu sonuç, kararların kaçınılmaz olarak başarısız olduğu inancına meydan okuyor. Geleneksel hedef belirleme tavsiyelerinden ziyade daha esnek ve uzun vadeli bir yaklaşımın etkili olabileceği görülüyor.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Claude Sift Beacon Kanıtları Paylaşıldı",
    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
    "zaman": "2026-12-31T08:50:46+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "GitHub üzerinde paylaşılan bir depo, Claude ve ilgili araçların güvenlik veya veri sızıntısı analizine yönelik bulguları ve kanıtları barındırıyor.",
+   "ozet": "GitHub üzerinde Claude Sift Beacon ile ilgili kanıtlar ve teknik belgeler yayınlandı. Bu depo yazılımcılar arasında ilgi gördü ve tartışmalara yol açtı.",
    "puan": 3.0
   },
   {
-   "baslik": "Eski Asus Laptopların Dokunmatik Yüzey Sürücüsünde Güvenlik Açığı",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
-   "zaman": "2026-12-31T07:40:24+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "Eski model Asus dizüstü bilgisayarların dokunmatik yüzey sürücüsünde yerel ayrıcalık yükseltmeye (LPE) yol açan bir güvenlik açığı (CVE-2026-137719) tespit edildi.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "NASA Görüntüleriyle El Niño'nun Küresel Etkileri",
-   "link": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
-   "zaman": "2026-12-31T07:40:04+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "NASA uydu görüntüleri, El Niño hava olayının dünya genelindeki çevresel ve iklimsel etkilerini gözler önüne serdi.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Busy Beaver Rekorlarında Yeni Gelişme",
-   "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-   "zaman": "2026-12-30T22:09:49+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "Matematik ve hesaplama teorisinde Busy Beaver fonksiyonuna dair yeni rekorlar ve karmaşıklık sınırları tartışılıyor.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Computer Please Projesi",
+   "baslik": "Computer, Please Projesi Yayında",
    "link": "https://computerplease.dev/",
    "zaman": "2026-12-31T01:19:32+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "Yazılım dünyasında paylaşılan ve geliştiricilerin dikkatini çeken Computer Please web projesi Hacker News'te tartışıldı.",
+   "ozet": "Geliştiriciler tarafından paylaşılan Computer, Please projesi internet üzerinde ilgi çekerek Hacker News kullanıcılarının beğenisini kazandı ve tartışma başlattı.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Linux 7.5, ASUS NVMe Yuvaları İçin Yeni RGB LED Sürücüsü Getiriyor",
+   "link": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
+   "zaman": "2026-12-31T06:15:50-05:00",
+   "konu": "Donanım",
+   "ozet": "ASUS ROG STRIX Arion gibi harici NVMe yuvalarına sahip kullanıcılar için 'asus-aura-scsi' sürücüsü Linux 7.5 çekirdeğine eklendi. Bu sayede cihazın RGB LED aydınlatması doğrudan Linux üzerinden kontrol edilebilecek.",
+   "puan": 3.0
+  },
+  {
+   "baslik": "Trump Yönetiminin Tek Bir Bilim Politikası Değil, Dört Politikası Var",
+   "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+   "zaman": "2026-12-30T20:12:33+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Mevcut yönetimin bilime yaklaşımı gerekenden bile daha fazla karışık bir yapı sergiliyor. Tek bir tutarlı politika yerine farklı yaklaşımlar benimsenmiş durumda.",
    "puan": 2.0
   },
   {
-   "baslik": "Hacker News Kullanıcılarından Yeni Yıl Mesajı",
-   "link": "https://news.ycombinator.com/item?id=51130763",
-   "zaman": "2026-12-31T10:11:24+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "Hacker News platformunda paylaşılan gönderide Python'ın sympy kütüphanesi kullanılarak bir sonraki asal sayıyı bulan küçük bir kod parçacığıyla yeni yıl kutlandı.",
+   "baslik": "Günün Astronomi Fotoğrafı: Fırlatmalarla Dolu Bir Yıl",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "zaman": "2026-12-31T05:05:00+00:00",
+   "konu": "Bilim",
+   "ozet": "Günün Astronomi Fotoğrafı (APOD) arşivinde evrenin keşfi için her gün farklı bir görsel sunuluyor. Profesyonel gökbilimciler tarafından hazırlanan açıklamalarla birlikte uzayın gizemleri paylaşılıyor.",
+   "puan": 2.0
+  },
+  {
+   "baslik": "Bateristler Daha Yüksek Ölüm Riskiyle mi Karşı Karşıya?",
+   "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+   "zaman": "2026-12-30T21:07:58+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Spinal Tap laneti analizi üzerinden bateristlerin ölüm riski masaya yatırıldı. Metinde mizahi bir dille her yıl onlarca insanın kendiliğinden alev aldığı ancak bunun pek rapor edilmediği belirtiliyor.",
+   "puan": 1.0
+  },
+  {
+   "baslik": "2027'ye Geri Sayım: '1' Şeklindeki Bulut",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "zaman": "2026-12-31T05:00:00+00:00",
+   "konu": "Bilim",
+   "ozet": "Yeni yıla girilirken Yeni Zelanda'nın Güney Adası üzerinde '1' rakamı şeklinde uzanan uzun bir merceksi bulut dikkat çekti. Bu ilginç doğa olayı gökyüzünde görkemli bir görüntü oluşturdu.",
    "puan": 1.0
   }
  ]
