@@ -1,6 +1,44 @@
 {
-  "Oyun geliştirme": ["https://godotengine.org/rss.xml", "https://www.gamedeveloper.com/rss.xml"],
-  "Yapay zekâ": ["https://huggingface.co/blog/feed.xml", "https://openai.com/news/rss.xml", "https://the-decoder.com/feed/"],
-  "Yazılım ve web": ["https://hnrss.org/frontpage", "https://github.blog/feed/"],
-  "Donanım": ["https://www.tomshardware.com/feeds/all", "https://www.phoronix.com/rss.php"]
+  "Teknoloji": [
+    "https://www.theverge.com/rss/index.xml",
+    "https://feeds.arstechnica.com/arstechnica/index",
+    "https://techcrunch.com/feed/"
+  ],
+  "Bilim": [
+    "https://www.nature.com/nature.rss",
+    "https://www.sciencedaily.com/rss/all.xml",
+    "https://phys.org/rss-feed/",
+    "https://www.nasa.gov/feed/"
+  ],
+  "Oyun geliştirme": [
+    "https://godotengine.org/rss.xml",
+    "https://www.gamedeveloper.com/rss.xml"
+  ],
+  "Yapay zekâ": [
+    "https://huggingface.co/blog/feed.xml",
+    "https://openai.com/news/rss.xml",
+    "https://the-decoder.com/feed/",
+    "https://simonwillison.net/atom/everything/",
+    "https://vllm.ai/blog/rss.xml",
+    "https://www.reddit.com/r/MachineLearning/.rss",
+    "https://www.reddit.com/r/LocalLLaMA/.rss",
+    "https://github.com/vllm-project/vllm/releases.atom",
+    "https://github.com/sgl-project/sglang/releases.atom",
+    "https://github.com/triton-lang/triton/releases.atom",
+    "https://github.com/karpathy.atom"
+  ],
+  "Yazılım ve web": [
+    "https://hnrss.org/frontpage?points=150",
+    "https://github.blog/feed/",
+    "https://www.seangoedecke.com/rss.xml",
+    "https://lwn.net/headlines/rss"
+  ],
+  "Donanım": [
+    "https://www.tomshardware.com/feeds/all",
+    "https://www.phoronix.com/rss.php",
+    "https://newsletter.semianalysis.com/feed"
+  ],
+  "Finans": [
+    "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+  ]
 }
