@@ -91,6 +91,8 @@ const RENK = {
   "Yapay zekâ": "#8ab4f8",
   "Yazılım ve web": "#7fd8a9",
   "Donanım": "#f6c65b",
+  "Teknoloji": "#c9a6ff",
+  "Finans": "#c5d86d",
 };
 const YEDEK = ["#c9a6ff", "#6fd3e0", "#f5a06e", "#c5d86d"];
 const renk = k => RENK[k] || YEDEK[[...k].reduce((t, c) => t + c.codePointAt(0), 0) % YEDEK.length];
