@@ -1,7 +1,7 @@
 name: Haberleri güncelle
 on:
   schedule:
-    - cron: "43 3 * * *"   # Türkiye saatiyle 06:43
+ - cron: "43 3,15 * * *"   # Türkiye saatiyle 06:43 ve 18:43
   workflow_dispatch:
 permissions:
   contents: write
