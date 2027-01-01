@@ -1,406 +1,390 @@
 {
- "guncelleme": "2026-12-31T12:03:58.947320+00:00",
- "uyari": "",
+ "guncelleme": "2027-01-01T15:04:14.688087+00:00",
+ "uyari": "Bugün Türkçe özet alınamadı; haberler orijinal dilinde.",
  "haberler": [
   {
-   "baslik": "Anthropic Güvenliği En Ön Sıraya Koyuyor",
-   "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-   "zaman": "2026-12-31T11:07:55+00:00",
+   "baslik": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "zaman": "2027-01-01T14:11:07+00:00",
+   "konu": "Teknoloji",
+   "ozet": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+   "puan": 0
+  },
+  {
+   "baslik": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+   "zaman": "2027-01-01T09:00:00-05:00",
+   "konu": "Teknoloji",
+   "ozet": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is ",
+   "puan": 0
+  },
+  {
+   "baslik": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "zaman": "2027-01-01T08:00:00-05:00",
+   "konu": "Teknoloji",
+   "ozet": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp",
+   "puan": 0
+  },
+  {
+   "baslik": "What to expect at CES 2027",
+   "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+   "zaman": "2027-01-01T08:00:00-05:00",
+   "konu": "Teknoloji",
+   "ozet": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (m",
+   "puan": 0
+  },
+  {
+   "baslik": "Strange prehistoric squid was the chunkiest of its kind",
+   "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+   "zaman": "2027-01-01T13:00:00+00:00",
+   "konu": "Teknoloji",
+   "ozet": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+   "puan": 0
+  },
+  {
+   "baslik": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "zaman": "2027-01-01T12:00:59+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "puan": 0
+  },
+  {
+   "baslik": "The government squeezes in one more startup stake before 2027",
+   "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "zaman": "2027-01-01T00:27:13+00:00",
+   "konu": "Teknoloji",
+   "ozet": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+   "puan": 0
+  },
+  {
+   "baslik": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "zaman": "2026-12-31T19:27:58+00:00",
+   "konu": "Teknoloji",
+   "ozet": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "puan": 0
+  },
+  {
+   "baslik": "What made California storms bad enough to postpone the Rose Parade",
+   "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+   "zaman": "2026-12-31T14:24:54-05:00",
+   "konu": "Teknoloji",
+   "ozet": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postp",
+   "puan": 0
+  },
+  {
+   "baslik": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "zaman": "2026-12-31T18:30:00+00:00",
+   "konu": "Teknoloji",
+   "ozet": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "puan": 0
+  },
+  {
+   "baslik": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "zaman": "2026-12-31T18:13:23+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+   "puan": 0
+  },
+  {
+   "baslik": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+   "zaman": "2026-12-31T13:00:55+00:00",
+   "konu": "Teknoloji",
+   "ozet": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+   "puan": 0
+  },
+  {
+   "baslik": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+   "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+   "zaman": "2027-01-01T10:00:01-05:00",
+   "konu": "Bilim",
+   "ozet": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+   "puan": 0
+  },
+  {
+   "baslik": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+   "link": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+   "zaman": "2027-01-01T08:20:01-05:00",
+   "konu": "Bilim",
+   "ozet": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More recently, alternating current (AC), which periodically reverses direction, has a",
+   "puan": 0
+  },
+  {
+   "baslik": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "zaman": "2027-01-01T05:05:00+00:00",
+   "konu": "Bilim",
+   "ozet": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+   "puan": 0
+  },
+  {
+   "baslik": "2027 and Still Counting",
+   "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "zaman": "2027-01-01T05:00:00+00:00",
+   "konu": "Bilim",
+   "ozet": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+   "puan": 0
+  },
+  {
+   "baslik": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "link": "https://www.nasa.gov/news-release/nasa/",
+   "zaman": "2027-01-01T03:02:03+00:00",
+   "konu": "Bilim",
+   "ozet": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space t",
+   "puan": 0
+  },
+  {
+   "baslik": "Turning plants into efficient biofactories",
+   "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
+   "zaman": "2026-12-31T13:00:01-05:00",
+   "konu": "Bilim",
+   "ozet": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+   "puan": 0
+  },
+  {
+   "baslik": "California storms force Rose Parade delay as worst yet to come",
+   "link": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+   "zaman": "2026-12-31T12:40:01-05:00",
+   "konu": "Bilim",
+   "ozet": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+   "puan": 0
+  },
+  {
+   "baslik": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+   "zaman": "2026-12-31T12:11:49-05:00",
+   "konu": "Bilim",
+   "ozet": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday chemical exposures as breast cancer rates climb, particularly among younger women.",
+   "puan": 0
+  },
+  {
+   "baslik": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "zaman": "2026-12-31T17:00:05+00:00",
+   "konu": "Bilim",
+   "ozet": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors o",
+   "puan": 0
+  },
+  {
+   "baslik": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+   "zaman": "2026-12-31T09:14:30-05:00",
+   "konu": "Bilim",
+   "ozet": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities.",
+   "puan": 0
+  },
+  {
+   "baslik": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+   "zaman": "2026-12-31T05:27:35-05:00",
+   "konu": "Bilim",
+   "ozet": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+   "puan": 0
+  },
+  {
+   "baslik": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "zaman": "2026-12-31T04:07:41-05:00",
+   "konu": "Bilim",
+   "ozet": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this",
+   "puan": 0
+  },
+  {
+   "baslik": "Bryant Francis' top 10 games of 2026",
+   "link": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+   "zaman": "2026-12-31T23:19:25+00:00",
+   "konu": "Oyun geliştirme",
+   "ozet": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
+   "puan": 0
+  },
+  {
+   "baslik": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "zaman": "2027-01-01T14:58:32+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "Google'ın aksine hacklenmeyi önleyen Anthropic, güvenliği önümüzdeki yıl en büyük önceliği yapacağını duyurdu. CEO Dario Amodei, demokrasilerin modellerini hırsızlıktan koruyamayacaklarsa yapay zekâda liderlik etmelerinin bir anlamı olmadığını belirtti.",
-   "puan": 7.0
+   "ozet": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: Ri",
+   "puan": 0
   },
   {
-   "baslik": "İngiltere'de Yapay Zekâ Nedeniyle Mezun İş İlanlarında Düşüş",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
-   "zaman": "2026-12-30T18:59:33+00:00",
-   "konu": "Donanım",
-   "ozet": "İngiltere'nin en büyük işe alım firması Reed, yapay zekânın etkisiyle mezun iş ilanlarında yüzde 80'e yakın bir düşüş yaşandığını bildirdi. Programcılık rolleri bu krizden en çok etkilenen alanlar arasında yer alıyor.",
-   "puan": 7.0
-  },
-  {
-   "baslik": "2026'nın En Kötü Siber Saldırıları ve Veri İhlalleri",
-   "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-   "zaman": "2026-12-30T17:05:00+00:00",
-   "konu": "Teknoloji",
-   "ozet": "2026 yılı boyunca yaşanan devasa DOGE veri ihlali, kritik altyapı sızmaları ve federal ajansların hacklenmesi gibi en zarar verici siber güvenlik olayları derlendi. Yılın öne çıkan güvenlik açıkları bu raporda ele alındı.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "Washington'dan Şifreleme Algoritmaları İçin Uyarı",
-   "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
-   "zaman": "2026-12-31T09:55:57+00:00",
+   "baslik": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "zaman": "2027-01-01T13:23:51+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "NSA ve CISA dahil beş ABD ajansı, şirketlerin kuantum sonrası kriptografiye geçerken ilk önce hangi kriptografik algoritmaları değiştirmesi gerektiğini açıkladı. DSA, P-256 ve Ed25519 gibi savunmasız algoritmaların hızla terk edilmesi isteniyor.",
-   "puan": 6.0
+   "ozet": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "puan": 0
   },
   {
-   "baslik": "SpaceX'in Grok Modelini Eğitmek İçin Claude'u Kullandığı İddiası",
-   "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-   "zaman": "2026-12-30T17:35:15+00:00",
+   "baslik": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "zaman": "2027-01-01T09:01:47+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "The New York Times'ın haberine göre SpaceX, Grok modelini eğitmek için gizlice Anthropic'in modellerini kullandı. Anthropic erişimi kestikten sonra SpaceX mühendislerinin kişisel hesaplar ve üçüncü taraf sağlayıcılar üzerinden eğitime devam ettiği belirtildi.",
-   "puan": 6.0
+   "ozet": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after ",
+   "puan": 0
   },
   {
-   "baslik": "OpenAI ve 3D Baskı ile Tony Stark Tarzı Jarvis Deneyimi",
-   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
-   "zaman": "2026-12-30T01:28:11+00:00",
+   "baslik": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "zaman": "2027-01-01T08:01:11+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "OpenAI'ın teknolojisi kullanılarak sesli komutlarla Mac üzerindeki Bambu Studio kontrol edildi ve basit bir 3D nesne modelletilerek yazıcıya gönderildi. Bu deneyim, kullanıcısı tarafından Iron Man'deki Jarvis sistemine benzetildi.",
-   "puan": 6.0
+   "ozet": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Cl",
+   "puan": 0
   },
   {
-   "baslik": "Yazılım Geliştirmede Yapay Zekâ ve Yeni Bir Dönem",
-   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-   "zaman": "2026-12-30T01:19:23+00:00",
+   "baslik": "Quoting Ben Collins",
+   "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "zaman": "2027-01-01T01:39:12+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "Amos Wenger, elleriyle kod yazmaktan zevk aldığını ancak yapay zekâ çağında artık kendisini bir zanaatkar kod yazarı değil bir mucit gibi hissettiğini belirtti. Yapay zekâ destekli programlama araçlarının geliştiriciler için yeni bir temsil düzeyi sağladığı vurgulandı.",
-   "puan": 6.0
+   "ozet": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.",
+   "puan": 0
   },
   {
-   "baslik": "Claude AI, 1980'lerden Kalma Sun Workstation'ları Canlandırdı",
-   "link": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
-   "zaman": "2026-12-31T06:59:23-05:00",
-   "konu": "Donanım",
-   "ozet": "Linux çekirdeği eski donanım desteğini bırakırken, m68k mimarisi gibi nostaljik sistemlerde çalışmalar devam ediyor. Yapay zekâ ve LLM'ler sayesinde 1980'lerin sonundan kalma Sun-3 UNIX iş istasyonları Linux üzerinde yeniden çalışır hale getirildi.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "Super Mario Bros. Kartuşunda Hamlet Oyunu Sahnelendi",
-   "link": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
-   "zaman": "2026-12-31T11:30:00+00:00",
-   "konu": "Donanım",
-   "ozet": "Bir yayıncı, değiştirilmemiş 40KB'lık bir Super Mario Bros. kartuşundaki bir oyun hatasını (ACE) kullanarak Shakespeare'in Hamlet oyununun 29 bin 440 kelimesini sesli ve görsel olarak kontrolcü portları üzerinden aktarmayı başardı.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "SpaceX'ten Ay İçin Lunarlink Uydu Takımyıldızı",
-   "link": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
-   "zaman": "2026-12-31T11:00:00+00:00",
-   "konu": "Donanım",
-   "ozet": "SpaceX, Ay görevlerini desteklemek ve Ay yüzeyine yüksek hızlı internet sağlamak amacıyla 605 uydudan oluşan Lunarlink takımyıldızı projesini açıkladı. Bu uyduların optik bağlar aracılığıyla Starlink ağına bağlanması planlanıyor.",
-   "puan": 6.0
-  },
-  {
-   "baslik": "Meta'nın Yapay Zekâ Veri Merkezi Enerji İhtiyacı",
-   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-   "zaman": "2026-12-31T07:00:00-05:00",
-   "konu": "Teknoloji",
-   "ozet": "Meta'nın kırsal Louisiana'da kurduğu yeni yapay zekâ veri merkezinin, New Orleans şehrinin toplam elektrik tüketiminin üç katı kadar enerji harcaması bekleniyor. Yerel elektrik sağlayıcısı Entergy, bu devasa projenin enerji talebini karşılamak için üç yeni gaz santrali kurmayı planlıyor.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Savaş ve Ölüm Konulu Tahmin Piyasalarına Yasak",
-   "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-   "zaman": "2026-12-30T13:25:25-05:00",
-   "konu": "Teknoloji",
-   "ozet": "Beyaz Saray, başkanın savaş ve ölüm içeren tahmin piyasası bahislerini yasaklayan yeni bir yasayı imzaladığını açıktı. Bu hamle, Kalshi ve Polymarket gibi kayıtlı platformların sunabileceği sözleşmeleri kısıtlıyor.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Egzersizlerin Beyin Korumasındaki Rolü",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
-   "zaman": "2026-12-30T11:10:10-05:00",
-   "konu": "Bilim",
-   "ozet": "Bilim insanları, egzersizin kaslar tarafından üretilen bir proteinle dolaşımdaki parçacıkları zenginleştirerek hafızayı koruduğunu keşfetti. Bu parçacıkların yaşlı farelerde hafızayı geliştirdiği ve Alzheimer benzeri hafıza kayıplarını önlediği gözlemlendi.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Mars'ta Yaşam Yüzeyin Hemen Altında Olabilir",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-   "zaman": "2026-12-30T10:49:22-05:00",
-   "konu": "Bilim",
-   "ozet": "Mars'ta yaşamın yüzeyin milimetrelerce altında, havadan su çekerek ve neredeyse tüm Mars yılı boyunca uykuda kalarak saklanabileceği belirtildi. Bilim insanları, canlı mikropların aranmasına rehberlik edebilecek beş hayatta kalma stratejisi belirledi.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Kuantum Cihazlarındaki Kusurları Gösteren Manyetik Girdaplar",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-   "zaman": "2026-12-30T10:20:12-05:00",
-   "konu": "Bilim",
-   "ozet": "Fizikçiler, minik manyetik girdapların kuantum cihazları sökülmeden içlerindeki gizli kusurları ortaya çıkarabileceğini keşfetti. Bu beklenmedik keşif, geleneksel denetim maliyetlerini düşürerek daha iyi bilgisayar belleği ve sensörler geliştirmeyi sağlayabilir.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Helen Toner'dan Google'ın Yapay Zekâ Duyurusuna Eleştiri",
-   "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-   "zaman": "2026-12-30T12:44:22+00:00",
+   "baslik": "unkernel",
+   "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "zaman": "2026-12-31T23:47:39+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "Helen Toner, Google'ın belirsiz duyurusuna tepki göstererek, model ağırlıklarının çalınmadığı durumlarda bunun derhal netleştirilmesi gerektiğini belirtti. Bu durumun lider bir yapay zekâ şirketinin başına gelen ilk veri sızıntısı olabileceği ifade ediliyor.",
-   "puan": 5.0
+   "ozet": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that projec",
+   "puan": 0
   },
   {
-   "baslik": "WhatsApp Meta Veri Toplama Politikası Eleştirildi",
-   "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-   "zaman": "2026-12-31T06:05:35+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "WhatsApp'ın meta veri toplama uygulamalarının, uçtan uca şifrelemenin güvenliğini zayıflattığına dair analizler ve teknik tartışmalar yayımlandı.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "2026'nın En Popüler Kodlama Ajanları ve Otomasyon Yazıları",
-   "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-   "zaman": "2026-12-30T16:00:00+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "GitHub Blog, 2026 yılında yazılımcıların yapay zekâ ajanları ve otomasyon araçlarıyla geliştirme yaparken en çok okuduğu blog yazılarını derledi.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Linux Çekirdeği İçin Yeni Kararlı Sürümler Çıktı",
-   "link": "https://lwn.net/Articles/1117028/",
-   "zaman": "2026-12-30T13:59:55+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "Greg Kroah-Hartman, 6.12.124, 6.6.167 ve 6.1.197 kararlı Linux çekirdeği sürümlerinin yayınlandığını duyurdu. Bu güncellemelerin eski LTS sürümlerini kullananlar için bilinen hata düzeltmelerini içerdiği belirtildi.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "ReactOS Katmanlı Pencereler ve Aero Efekti Desteği Kazandı",
-   "link": "https://www.phoronix.com/news/ReactOS-Layered-Windows",
-   "zaman": "2026-12-31T06:38:01-05:00",
-   "konu": "Donanım",
-   "ozet": "ReactOS işletim sistemi, yılbaşı arifesinde katmanlı pencereler ve Windows Aero Glass efekti için geliştirilmiş destek duyurdu. Yapılan birleştirilmiş düzeltmelerle birçok Windows uygulamasındaki grafik sorunları giderildi.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Sri Lanka'da Uçan Taksi Dönemi Başlıyor",
-   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-   "zaman": "2026-12-30T23:13:14+00:00",
-   "konu": "Finans",
-   "ozet": "Çinli uçan taksi şirketi Ehang, Çin dışında ilk defa Sri Lanka'dan hava işletmecisi sertifikası aldı. Bu gelişmeyle küçük Asya ülkesi, turistleri uçan taksilerle taşıyan ilk ülke olmaya hazırlanıyor.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Fed Tutanakları Yeni Faiz Artışlarına İşaret Ediyor",
-   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "zaman": "2026-12-30T19:43:41+00:00",
-   "konu": "Finans",
-   "ozet": "Federal Rezerv'in 8-9 Aralık toplantısına ait tutanaklar yayımlandı. Tutanaklar, bazı yetkililerin daha büyük adımlara açık olmasıyla birlikte ilerleyen dönemde yeni faiz artışlarının gelebileceğini gösteriyor.",
-   "puan": 5.0
-  },
-  {
-   "baslik": "Mercedes-AMG GT 55 Tanıtıldı",
-   "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-   "zaman": "2026-12-31T07:00:00-05:00",
-   "konu": "Teknoloji",
-   "ozet": "Austin'deki Formula 1 pistinde tanıtılan 2027 Mercedes-AMG GT 55 4-Door Coupe, V8 sesini andıran yapısıyla dikkat çekiyor. Araç, arkadan itişli Drift Modu ile sıfırdan kalkışlarda etkileyici bir performans sergiliyor.",
-   "puan": 4.0
-  },
-  {
-   "baslik": "Jeotermal Enerji Elektrik Şebekesini Şekillendirecek",
-   "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-   "zaman": "2026-12-30T16:45:00+00:00",
-   "konu": "Teknoloji",
-   "ozet": "Jeotermal enerji alanında geçtiğimiz yıl kaydedilen büyük gelişmeler, 2027 yılı için sektörü dönüştürecek önemli bir konuma getirdi. Yeni yılda enerji şebekelerinde jeotermal kaynakların daha aktif kullanılması bekleniyor.",
-   "puan": 4.0
-  },
-  {
-   "baslik": "Şili'deki Orman Yangınlarını Artıran İstilacı Bitkiler",
-   "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
-   "zaman": "2026-12-30T20:20:01-05:00",
-   "konu": "Bilim",
-   "ozet": "İklim değişikliği ve uzun süreli kuraklıkların yanı sıra istilacı yabancı bitkilerin de Şili'deki orman yangınlarının yayılmasında rol oynadığı tespit edildi. Bu bitkilerin ekosistemlerin yanıcılığını artırarak yangın davranışını değiştirdiği belirtiliyor.",
-   "puan": 4.0
-  },
-  {
-   "baslik": "NASA'nın Artemis III Test Geri Sayımı Açıklandı",
-   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-   "zaman": "2026-12-30T19:21:39+00:00",
-   "konu": "Bilim",
-   "ozet": "Artemis III görevi öncesinde NASA astronotları ve ESA astronotu Luca Parmitano'nun düşük Dünya yörüngesindeki kenetlenme hedefleri için hazırlıklar sürüyor. Florida'daki Kennedy Uzay Merkezi'ndeki fırlatma ekibi test sürecini yürütüyor.",
-   "puan": 4.0
-  },
-  {
-   "baslik": "NEJM AI Dergisinden Hakem Değerlendirmesinde Yapay Zekâ Adımı",
-   "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-   "zaman": "2026-12-30T18:17:47+00:00",
+   "baslik": "Grok 5 and River-1-Base",
+   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "zaman": "2026-12-31T23:33:36+00:00",
    "konu": "Yapay zekâ",
-   "ozet": "2027'den itibaren NEJM AI, başvuru yoğunluğuyla başa çıkabilmek için hakem incelemesinde yapay zekâ destekli editör kontrollerini standart hale getirecek. Yapay zekâ araçları hata tespiti yapacak ancak nihai kararları insan editörler verecek.",
-   "puan": 4.0
+   "ozet": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmark",
+   "puan": 0
   },
   {
-   "baslik": "Sri Lanka'daki Akademi Hakkında Yapay Zekâ ve Nefret Söylemi İddiası",
-   "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-   "zaman": "2026-12-31T09:16:33+00:00",
+   "baslik": "Security updates for Friday",
+   "link": "https://lwn.net/Articles/1117214/",
+   "zaman": "2027-01-01T14:09:11+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "Sri Lanka merkezli bir 'akademi'nin, İngiltere'ye yönelik yapay zekâ üretimi ırkçı ve nefret içerikli materyaller yaymak üzere yüzlerce kişiye eğitim verdiği iddia edildi.",
-   "puan": 4.0
+   "ozet": "Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, ",
+   "puan": 0
   },
   {
-   "baslik": "Paperless-ngx Belge Yönetim Sistemi Gelişmeleri",
-   "link": "https://lwn.net/Articles/1107829/",
-   "zaman": "2026-12-30T14:55:28+00:00",
+   "baslik": "localhost has automatic subdomains",
+   "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "zaman": "2027-01-01T12:46:10+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "Kağıtsız ofis hedefi doğrultusunda geliştirilen Paperless-ngx belge yönetim sistemi, OCR, etiketleme ve etkinlik tabanlı iş akışları gibi özellikleriyle taranmış belgelerin yönetimini kolaylaştırıyor.",
-   "puan": 4.0
+   "ozet": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 225 # Comments: 50",
+   "puan": 0
   },
   {
-   "baslik": "Çarşamba Günü İçin Çeşitli Güvenlik Güncellemeleri",
-   "link": "https://lwn.net/Articles/1117027/",
-   "zaman": "2026-12-30T13:50:41+00:00",
+   "baslik": "Tell HN: You can't ever change your Anthropic email",
+   "link": "https://news.ycombinator.com/item?id=51145835",
+   "zaman": "2027-01-01T12:02:37+00:00",
    "konu": "Yazılım ve web",
-   "ozet": "Debian, Fedora, Gentoo, Mageia, Slackware, SUSE ve Ubuntu gibi birçok Linux dağıtımı; Samba, OpenSSH, Glibc ve OpenSSL gibi paketler için kritik güvenlik güncellemeleri yayınladı.",
-   "puan": 4.0
+   "ozet": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting ",
+   "puan": 0
   },
   {
-   "baslik": "NVIDIA VA-API Sürücüsüne 'Ultra Direct Edition' Güncellemesi",
-   "link": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
-   "zaman": "2026-12-31T06:30:19-05:00",
+   "baslik": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "zaman": "2027-01-01T08:13:18+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 198 # Comments: 60",
+   "puan": 0
+  },
+  {
+   "baslik": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "link": "https://github.com/openai/codex/issues/71902",
+   "zaman": "2027-01-01T07:21:10+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 749 # Comments: 172",
+   "puan": 0
+  },
+  {
+   "baslik": "Moral mazes in big tech companies",
+   "link": "https://seangoedecke.com/moral-mazes/",
+   "zaman": "2027-01-01T00:00:00+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "",
+   "puan": 0
+  },
+  {
+   "baslik": "Niri 26.12 released",
+   "link": "https://lwn.net/Articles/1117144/",
+   "zaman": "2026-12-31T14:17:58+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features, enhancements for ultra-wide monitors, and many other improvements. LWN covered nir",
+   "puan": 0
+  },
+  {
+   "baslik": "Security updates for Thursday",
+   "link": "https://lwn.net/Articles/1117143/",
+   "zaman": "2026-12-31T14:03:58+00:00",
+   "konu": "Yazılım ve web",
+   "ozet": "Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and v",
+   "puan": 0
+  },
+  {
+   "baslik": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slightly but still provided over 62% of AI compute",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+   "zaman": "2027-01-01T15:00:00+00:00",
    "konu": "Donanım",
-   "ozet": "Üçüncü taraf açık kaynaklı NVIDIA VA-API sürücüsü, CUDA arayüzlerini atlayarak doğrudan çekirdek modülleriyle iletişim kuran 'Ultra Direct Edition' sürümüne kavuştu. Bu güncellemeyle sıfır kopyalı video çözme desteği getirildi.",
-   "puan": 4.0
+   "ozet": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
+   "puan": 0
   },
   {
-   "baslik": "EPA Çevrimiçi Arşivini Kapatmaktan Vazgeçti",
-   "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-   "zaman": "2026-12-30T17:59:07-05:00",
-   "konu": "Teknoloji",
-   "ozet": "Çevre Koruma Ajansı (EPA), arama yapılabilir web arşivini kapatma tarihini erteleyerek arşivi açık tutmaya karar verdi. Bilim insanları ve savunuculuk gruplarının karşı çıktığı bu arşiv, on binlerce tarihi kayıt barındırıyor.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Kalshi Piyasalarında Eşitlik Tartışması",
-   "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-   "zaman": "2026-12-30T18:49:46+00:00",
-   "konu": "Teknoloji",
-   "ozet": "Kalshi her oyuncuya adil bir ortam sunduğunu iddia etse de, bir Wall Street Journal araştırması bazı büyük oyuncuların önemli avantajlara sahip olduğunu öne sürüyor.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Oura Ring 5 ve RingConn Gen 3 Karşılaştırması",
-   "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-   "zaman": "2026-12-30T15:43:18+00:00",
-   "konu": "Teknoloji",
-   "ozet": "Tatil sonrası kendini ödüllendirmek isteyenler için Oura Ring 5 ve RingConn Gen 3 akıllı yüzük modelleri kıyaslandı. Her iki cihazın sunduğu özelliklerin kullanıcılar için hangi durumlarda daha uygun olduğu incelendi.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Akıllı Cihaz Şirketlerinin Büyüme Sancıları",
-   "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-   "zaman": "2026-12-30T13:00:27+00:00",
-   "konu": "Teknoloji",
-   "ozet": "2026 yılında akıllı cihaz şirketlerinin büyüme süreçlerinin bedelini tüketiciler ödedi. Yazıda, en son yazılımlara sahip olmasa bile bir buzdolabının temel görevi olan yiyecekleri soğutması gerektiği vurgulandı.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Tahmin Piyasaları Kumar mı?",
-   "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-   "zaman": "2026-12-30T12:00:04+00:00",
-   "konu": "Teknoloji",
-   "ozet": "Mahkemeler, spor etkinliği sözleşmelerinin kumar olmadığı yönündeki savunmaları birer birer reddediyor. Tahmin piyasası platformlarının bu iddiaları yargı tarafından geri çevrildi.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "2026 NASA Mühendislik ve Güvenlik Merkezi Ödülleri",
-   "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-   "zaman": "2026-12-30T20:20:27+00:00",
-   "konu": "Bilim",
-   "ozet": "NASA Mühendislik ve Güvenlik Merkezi (NESC) tarafından kimyasal, malzemesel ve ısıl değerlendirmelerdeki liderlikleri nedeniyle öne çıkan isimlere ödüller verildi. Janelle L. Coutts, Susana P. Douglas ve Dr. Jessica A. Gaskin onurlandırılan isimler arasında yer aldı.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Soyu Tükenmiş Güney Afrika Keçisinin Diş İzleri",
-   "link": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
-   "zaman": "2026-12-30T15:00:02-05:00",
-   "konu": "Bilim",
-   "ozet": "Güney Afrika'da yaşamış soyu tükenmiş bir keçi akrabasının dişlerindeki mikro çentikler incelendi. Daha önce sadece ot yediği düşünülen bu canlının aslında yaprak ve çalılarla beslendiği ortaya çıktı.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Bitki Köklerinin Neden Dalgalı Büyüdüğüne Dair Model",
-   "link": "https://phys.org/news/2026-12-simple-roots.html",
-   "zaman": "2026-12-30T13:20:01-05:00",
-   "konu": "Bilim",
-   "ozet": "Bazı bitki köklerinin dümdüz aşağı büyümek yerine dalgalı yollar izlediği biliniyor. Geliştirilen basit bir model, bu dalgalı köklerin neden bazı bitkilerde ortaya çıkıp diğerlerinde çıkmadığını açıklamaya çalışıyor.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Yüksek Enerjili Nükleer Geri Tepme ve Yeni Temel Kuvvet",
-   "link": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
-   "zaman": "2026-12-30T12:00:01-05:00",
-   "konu": "Bilim",
-   "ozet": "Evrendeki fazla yerçekimini açıklamak için öne sürülen karanlık madde parçacıkları henüz deneylerde doğrudan bulunamadı. Olağan maddelerle açıklanamayan durumlar için yeni bir temel kuvvet teorisi tartışılıyor.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Yılbaşı Kararları Gerçekten İşe Yarıyor mu?",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-   "zaman": "2026-12-30T09:13:57-05:00",
-   "konu": "Bilim",
-   "ozet": "Bir yıl süren bir çalışmaya katılanların yaklaşık yüzde altısının hâlâ yılbaşı kararlarına bağlı kaldığı görüldü. Bu sonuç, çoğu kararın kaçınılmaz olarak başarısız olduğu inancına meydan okurken esnek ve uzun vadeli bir yaklaşımın önemini işaret ediyor.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Claude Sift Beacon Kanıtları Paylaşıldı",
-   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "zaman": "2026-12-31T08:50:46+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "GitHub üzerinde Claude Sift Beacon ile ilgili kanıt ve dosyaların paylaşıldığı bir depo teknik çevrelerin dikkatini çekti.",
-   "puan": 3.0
-  },
-  {
-   "baslik": "Micron Garanti Süreci ve SSD Değişim Süresi Tartışması",
-   "link": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
-   "zaman": "2026-12-31T12:00:00+00:00",
+   "baslik": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
+   "link": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
+   "zaman": "2027-01-01T09:58:27-05:00",
    "konu": "Donanım",
-   "ozet": "Bir kullanıcının bozulan Crucial MX500 SATA SSD'sini garanti kapsamında daha üst model bir PCIe 5.0 sürücüyle değiştirme teklifi alması, yaklaşık iki ay süren bürokratik bir garanti sürecine dönüştü.",
-   "puan": 3.0
+   "ozet": "Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs...",
+   "puan": 0
   },
   {
-   "baslik": "Linux 7.5'e ASUS NVMe Muhafazaları İçin RGB Sürücüsü Eklendi",
-   "link": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
-   "zaman": "2026-12-31T06:15:50-05:00",
+   "baslik": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads",
+   "link": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "zaman": "2027-01-01T14:40:00+00:00",
    "konu": "Donanım",
-   "ozet": "ASUS ROG STRIX Arion gibi ROG NVMe harici muhafazaların RGB LED aydınlatmalarının kontrol edilebilmesi için 'asus-aura-scsi' sürücüsü Linux 7.5 çekirdeğine eklendi.",
-   "puan": 3.0
+   "ozet": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+   "puan": 0
   },
   {
-   "baslik": "Tahmin Piyasası Trader'ları 2027 Faiz Oranlarında Bölündü",
-   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "zaman": "2026-12-30T19:47:49+00:00",
-   "konu": "Finans",
-   "ozet": "Trader'lar, merkez bankasının gelecek yıl faiz oranlarını 25, 50 veya 75 baz puan artıracağı ihtimallerini birbirine yakın oranlarda fiyatlıyor. Piyasalar 2027 faiz politikası konusunda kararsız bir seyir izliyor.",
-   "puan": 3.0
+   "baslik": "Igalia Continues Improving AMDGPU HDR Linux Support",
+   "link": "https://www.phoronix.com/news/AMDGPU-HDR-Better-2027",
+   "zaman": "2027-01-01T09:30:34-05:00",
+   "konu": "Donanım",
+   "ozet": "Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year's Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR support...",
+   "puan": 0
   },
   {
-   "baslik": "Trump Yönetiminin Bilim Politikası Üzerine",
-   "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-   "zaman": "2026-12-30T20:12:33+00:00",
-   "konu": "Teknoloji",
-   "ozet": "Yazıda, mevcut ABD yönetiminin bilime yaklaşımının gerekenden çok daha karmaşık ve dağınık olduğu belirtiliyor. Yönetimin tek bir bilim politikası yerine dörde bölündüğü ifade ediliyor.",
-   "puan": 2.0
+   "baslik": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+   "link": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+   "zaman": "2027-01-01T14:20:00+00:00",
+   "konu": "Donanım",
+   "ozet": "LibreCodec adds native Windows support for HEVC/HEIC along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+   "puan": 0
   },
   {
-   "baslik": "2026 Yılının Uzay Fırlatmaları",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-   "zaman": "2026-12-31T05:05:00+00:00",
-   "konu": "Bilim",
-   "ozet": "Günün Astronomi Fotoğrafı (APOD) arşivi kapsamında 2026 yılındaki uzay fırlatmaları ve evrenin keşfi ele alındı. Her gün profesyonel gökbilimciler tarafından hazırlanan görseller ve açıklamalar paylaşıldı.",
-   "puan": 2.0
+   "baslik": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K",
+   "link": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+   "zaman": "2027-01-01T14:00:00+00:00",
+   "konu": "Donanım",
+   "ozet": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+   "puan": 0
   },
   {
-   "baslik": "Computer, Please Projesi",
-   "link": "https://computerplease.dev/",
-   "zaman": "2026-12-31T01:19:32+00:00",
-   "konu": "Yazılım ve web",
-   "ozet": "Yazılım dünyasında ilgi çeken Computer, Please adlı geliştirme projesi ve web sitesi Hacker News platformunda tartışıldı.",
-   "puan": 2.0
+   "baslik": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
+   "link": "https://www.phoronix.com/news/systemd-Security-Model",
+   "zaman": "2027-01-01T06:58:05-05:00",
+   "konu": "Donanım",
+   "ozet": "Lennart Poettering has kicked off the New Year with some new documentation for systemd...",
+   "puan": 0
   },
   {
-   "baslik": "Bateristler Daha Yüksek Ölüm Riskiyle mi Karşı Karşıya?",
-   "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-   "zaman": "2026-12-30T21:07:58+00:00",
-   "konu": "Teknoloji",
-   "ozet": "Metin, bateristlerin ölüm riski üzerine yapılan bir analize ve Spinal Tap lanetine değiniyor. Her yıl düzinelerce insanın kendiliğinden alev aldığı iddiası esprili bir dille aktarılıyor.",
-   "puan": 1.0
-  },
-  {
-   "baslik": "Yeni Yıla Doğru: '1' Şeklinde Bulut",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-   "zaman": "2026-12-31T05:00:00+00:00",
-   "konu": "Bilim",
-   "ozet": "Yeni yıla bir gün kala Yeni Zelanda’nın Güney Adası üzerinde '1' rakamı şeklini almış uzun merceksi bir bulut görüntülendi. Bu ilginç doğa olayı dikkat çekti.",
-   "puan": 1.0
+   "baslik": "Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance",
+   "link": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+   "zaman": "2027-01-01T06:48:33-05:00",
+   "konu": "Donanım",
+   "ozet": "Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now benchmarking up to 83% of the native performance...",
+   "puan": 0
   }
  ]
 }
