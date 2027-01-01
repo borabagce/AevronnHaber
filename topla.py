@@ -1,5 +1,5 @@
 """Haberleri toplar, Gemini ile Türkçeleştirir, docs/data.json dosyasına yazar."""
-import json, os, re, html, urllib.request
+import json, os, re, html, time, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -8,6 +8,8 @@ SAAT = 36          # kaç saat geriye bakılsın
 KATEGORI_BASI = 12 # her konudan en fazla kaç haber
 KAYNAK_BASI = 4   # tek bir siteden en fazla kaç haber
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+
+YEDEK_MODEL = "gemini-3.1-flash-lite"
 
 
 def indir(url, data=None, headers=None):
@@ -76,6 +78,22 @@ def topla():
     return haberler
 
 
+def sor(govde):
+    """Gemini'ye gönderir; yoğunluk hatasında bekleyip tekrar dener, sonra yedek modele geçer."""
+    basliklar = {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]}
+    denemeler = [(MODEL, 0), (MODEL, 30), (MODEL, 90), (YEDEK_MODEL, 10), (YEDEK_MODEL, 60)]
+    for sira, (model, bekle) in enumerate(denemeler, 1):
+        time.sleep(bekle)
+        try:
+            return indir(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                         govde, basliklar)
+        except (urllib.error.URLError, TimeoutError) as e:
+            kod = getattr(e, "code", None)
+            if sira == len(denemeler) or kod not in (None, 429, 500, 502, 503, 504):
+                raise
+            print(f"UYARI: {model} cevap vermedi ({kod or e}), tekrar denenecek.")
+
+
 def turkcelestir(haberler):
     girdi = [{"id": i, "konu": h["konu"], "baslik": h["baslik"], "metin": h["metin"]} for i, h in enumerate(haberler)]
     istem = (
@@ -87,10 +105,7 @@ def turkcelestir(haberler):
     )
     govde = {"contents": [{"parts": [{"text": istem}]}],
              "generationConfig": {"responseMimeType": "application/json"}}
-    cevap = json.loads(indir(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
-        json.dumps(govde).encode(),
-        {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]}))
+    cevap = json.loads(sor(json.dumps(govde).encode()))
     for c in json.loads(cevap["candidates"][0]["content"]["parts"][0]["text"]):
         i = c.get("id")
         if isinstance(i, int) and 0 <= i < len(haberler):
